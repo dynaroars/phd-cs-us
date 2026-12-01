@@ -251,10 +251,11 @@ Once we have agreed on a research direction you will have a lot of freedom to ex
 However, if you want to work on some areas that I am not interested in, then I would rather you find another faculty because I can't guide a topic I don't know or care about.
 
 That said, I am open to new ideas and directions #emph[if] you can convince me you can make them work.
-The best way to do that is as follows: if you come up with an idea that is quite different than what you're working on, #strong[do not] tell me about it, especially if you don't have good things to back it up, because I will likely shoot it down.
+The best way to do that is as follows: if you come up with an idea, especially on the topic I don't know much about, that is quite different than what you're working on, #strong[do not] tell me about it, especially if you don't have good things to back it up, because I will likely shoot it down.
 Instead, just pursue it (while still working on your main project), and build #emph[a prototype] and achieve some #emph[good results].
 If you can show me your ideas work with concrete results, I will much more open to them.
 This happens multiple times in my lab, and probably some of my students are currently working on secret ideas that I don't know about yet!
+
 
 == Are there other students you are interested in working with? If so, what would they be working on project-wise?
 Not sure what "other students" means.
@@ -262,7 +263,7 @@ But if the question is whether you have to compete with other students in the la
 As mentioned in @sec:own-projects, in the beginning you will likely work on projects with other students, but eventually you will have your own projects.
 Moreover, ROARS members are very collaborative and they help each other with ideas and problems.
 
-Now if the question is if I'd spend time working equally with all my students, then the answer is also NO.
+Now if the question is if I'd spend time working equally with all my students, then the answer is also _NO_.
 I will spend more time with students that get me excited and involved in their work by showing me progress and results.
 I made this explicitly to my students: get my attention by showing me results and progress!
 Don't just talk about ideas (or change them frequently), but show me results!
@@ -635,6 +636,7 @@ caption: [Even with largely negative reviews, we had a very positive rebuttal th
 ) <fig:rebuttal>
 
 == How should a student get sufficient background for their project? Do you expect them to take courses, read papers, or something else?
+
 I actually don't encourage my students to take courses or read many papers before they start working on their project.
 I strongly believe that the student should dig right into (existing) code, make changes, and break something.
 If it helps, reimplement it from scratch.
@@ -644,7 +646,7 @@ Reinventing the wheel is a great way to learn and understand something deeply---
 Reading papers won't reveal issues or limitations with the work, and might even demotivate the students (#emph["too many good work already, how do I come up with something better?"]).
 Every work has limitations, but if you understand the code very well (e.g., by reimplement it), you will find all the issues and think of ways to improve the work---that's how we come up with ideas and advance the state of the art.
 
-Not only does this apply to engineering or tool building projects, but also to theoretical work---find the flaws in the proofs and theorems (like  Paul Wolfskehl), and come up with ways to fix them and develop more elgance ones (and while we are at it, formalize the proof and check it with a proof assistant like Lean).
+Not only does this apply to engineering or tool building projects, but also to theoretical work---find the flaws in the proofs and theorems (like  Paul Wolfskehl), and come up with ways to fix them and develop more elegant ones (and while we are at it, formalize the proof and check it with a proof assistant like Lean).
 
 Once you understand something well, then you will be motivated to read papers in the area to see what others have done and how you can improve on them.
 You also will read papers in a different way---not with the "wow" or "impostor syndrome" feeling, but with the ability to understand the work deeply, appreciate the good stuff, and identify and improve the bad stuff---usually hidden in the polished writing.

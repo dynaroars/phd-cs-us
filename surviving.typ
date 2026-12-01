@@ -1,5 +1,5 @@
 // ============================================================================
-// Surviving and Owning Your CS PhD
+// Surviving and Thriving Your CS PhD
 // A Candid Handbook for Current Computer Science PhD Students in the U.S.
 // Companion volume to "Demystifying PhD Admissions in Computer Science"
 // ============================================================================
@@ -56,7 +56,7 @@
 // ============================================================================
 // Book Metadata
 // ============================================================================
-#let mytitle = "Surviving and Owning Your CS PhD"
+#let mytitle = "Surviving and Thriving Your CS PhD"
 #let mysubtitle = "An Unfiltered Handbook for Current Computer Science PhD Students in the U.S."
 #let me = "ThanhVu (Vu) Nguyen"
 #let institute = "George Mason University"
@@ -87,10 +87,10 @@
 }
 
 #let simpsons(s) = quote(
-  attribution: [#text(size: 0.85em)[*The Simpsons*]],
+  attribution: [#text(size: 0.85em)[*The Simpsons*  😱]],
   block: true,
 )[
-  #text(style: "italic", size: 0.9em)[#s]
+  #text(style: "italic", size: 0.85em)[#s]
 ]
 
 #let chapter-opener(hook) = block(above: 0.2em, below: 1.2em, breakable: false)[
@@ -304,8 +304,8 @@
     #text(size: 17pt, weight: "bold", fill: rgb("#111827"))[#me]
     #v(0.25em)
     #text(size: 13pt, fill: rgb("#4b5563"))[#institute]
-    #v(0.3em)
-    #text(size: 10pt, fill: rgb("#6b7280"))[Companion to _Demystifying PhD Admissions in Computer Science_]
+    // #v(0.3em)
+    // #text(size: 10pt, fill: rgb("#6b7280"))[Companion to _Demystifying PhD Admissions in Computer Science_]
     #v(0.3fr)
   ]
 ]
@@ -320,15 +320,12 @@
 
 #v(1fr)
 
-The goal of this book is the same as my admissions book, #link(demystifyurl)[_Demystifying PhD Admissions in Computer Science_]: to pull back the curtain on U.S. Computer Science PhD programs and tell students how things _actually_ work---without the polite academic boilerplate. #sorry
+// The goal of this book is the same as my admissions book, #link(demystifyurl)[_Demystifying PhD Admissions in Computer Science_]: to pull back the curtain on U.S. Computer Science PhD programs and tell students how things _actually_ work---without the polite academic tone that tries to please everyone.
 
-Too many PhD students spend their first two or three years guessing the unwritten rules: worrying about grades nobody looks at, reading fifty papers instead of building a prototype, hiding half-baked ideas because they're terrified of getting scooped, or taking reviewer hostility personally. Students with well-connected mentors eventually learn these rules over hallway chats. Everyone else learns them the hard way. #sorry
+// As with all my books, this one is *free and open-source* at #link(mybookgithub)[#mybookgithub].
 
-That is why this book is *free and open-source* at #link(mybookgithub)[#mybookgithub]. #sorry
 
-The angelfish on the cover is a nod to my aquarium at home (and to O'Reilly animal covers). Angelfish are stubborn, resilient, and thrive in conditions that wipe out flashier fish---pretty much what it takes to finish a CS PhD. #sorry
-
-#v(1.2em)
+// #v(1.2em)
 #emph-block[
   This #link(mybookgithub)[work] © #datetime.today().year() by #me is licensed under CC BY-NC 4.0. To view a copy of this license, visit #link("https://creativecommons.org/licenses/by-nc/4.0/")[creativecommons.org].
 ]
@@ -351,29 +348,29 @@ Getting admitted into a CS PhD program is hard, so first of all, _congratulation
 That said, admissions is actually the straightforward part: had fixed deadlines, a list of documents to upload, and a clear yes-or-no decision after half a year of waiting.
 
 The PhD itself is much _messier_.
-There is no guidelines for becoming a researcher, the milestones---if there are any---are vague, high GPA doesn't matter, and you get pissed off when someone ask when you will graduate. In addition, you're in a long term "marriage" with your advisor, who will more likely have a lot of expectations on how you work, but little guidance on how to actually do it.
+There is no guidelines for becoming a researcher, the milestones---if there are any---are vague, high GPA doesn't matter, and you get frustrated when someone ask when you will graduate. In addition, you're in a long term "marriage" with your advisor, who will have a lot of expectations on how you work, but little guidance on how to actually do it.
 
 
 Earlier, I wrote #link(demystifyurl)[_Demystifying PhD Admissions in Computer Science_] to explain how admissions work, and I wrote the #link(advisingurl)[_ROARS Lab Advising Guide_] so my own students would know what they were getting into before joining my lab.
-Still, every year I see current PhD students---in my group and elsewhere---run into the same avoidable problems: #sorry
+Still, every year I see current PhD students---in my group and elsewhere---run into the same avoidable problems:
 
 - Chasing a high GPA because it is easier than doing research.
 - Immerse themselves into related work as a way to avoid doing the actual research, or spending a year on a "survey" paper that nobody will read.
 - Waiting for their advisor to assign weekly tasks, or expect clear guidance on how to do research.
 - Complaining and getting frustrated about their papers getting rejected, or their reviews being "unfair", playing "find the champion and defector" during rebuttals, or submitting half-baked papers "just to get feedback."
 - Spending most of their time trying to get internships to help get a job instead of focusing on research and publications.
-- And in recent years, using AI/LLM blindly without mastering the underlying research problem, which leads to wasted time, hallucinated results, and even academic misconduct.
+- In recent years, using AI/LLM blindly without understanding the underlying research problem, which leads to wasted time, demotivated students, and even academic integrity issues.
 
 
 There are already plenty of good essays on grad school (e.g., in #link("https://github.com/dynaroars/phd-cs-us/blob/main/current-students.md")[our companion resource list].
 However, most of those classics were written between 1986 and 2019, though---before LLMs changed how we write code and papers, before big CS conferences grew to thousands of submissions with noisy reviewing, and before Discord and open-source GitHub repos became standard lab life.
 So this book is my attempt to put down practical, current advice for PhD students in U.S. CS programs.
 
-#paragraph[Note on Tone (and My Bias)][
+#caution-block[
   If you have read my #link(advisingurl)[advising guide], you already know my style: *blunt, subjective, and opinionated* (see the #link(<sec:disclaimer>)[Disclaimer]).
     Overly polite, neutral academic advice that tries to please a broad audience often ends up being generic and useless. So I will tell you what I actually think, even if it is uncomfortable or controversial.
 
-    At the same time, my view comes from my own background: I am a tenured CS professor in Software Engineering, Programming Languages, Formal Methods, and ML Verification; I am a hands-off advisor; and I was a first-generation PhD student at UNM and a postdoc at UMD. Thus, they are not universal truths (which I don't believe exist), and I encourage you to seek other perspectives as well (which in this book I will try to point you to).
+    At the same time, my view comes from my own background: I was a PhD student at the University of New Mexico, having a rocky start with my first advisor and ended up including a second advisor to help me finish my dissertation, but maintain great relationships with both after graduation.  I am now a tenured CS professor at George Mason University, and I work in Software Engineering, Programming Languages, Formal Methods, and ML Verification. I think I am a hands-off advisor, and I expect my students to be independent, self-motivated, and willing to take risks in their research. Thus, what I say here is colored by my own experience and my own advising style. So take my advice with a grain of salt, and always consider your own situation, your advisor's style, and your department's culture.
 ]
 
 
@@ -402,48 +399,57 @@ So this book is my attempt to put down practical, current advice for PhD student
 
 #simpsons[Trying is the first step towards failure.]
 
-Most first-year PhD students show up with the same problem: they were very good at being undergraduates.
-They know how to read a syllabus, chase an A, follow a grading rubric, and wait for the professor to hand out the next assignment.
-Those habits got you admitted, but they will actually hurt you in a PhD if you don't let go of them early. #sorry
+Many first-year PhD students show up with the same problem: they were very good at being undergraduates or MS students.
+They know how to read a syllabus, follow a grading rubric, argue about points, and get A's on homework and exams.
+Those habits might help you in undergrad and MS programs, but they will actually hurt you in a PhD, which focuses on research and not coursework.
 
 == What a CS PhD Actually Is
 
 In undergrad and most MS programs, you are learning things that other people already solved.
-Someone knows the answer, designed the homework so it's doable in a week, and grades you on getting it right. #sorry
+Your professor in your class already has the answer, designs the homework so it's doable in a week, and grades you on getting it right.
 
 In a PhD, you are training to become a researcher who produces *new* knowledge.
-Nobody has the answer key, and half the time your advisor isn't even sure the problem has a clean solution (or whether it's the right problem to work on).
-Matt Might's two-minute #link("https://matt.might.net/articles/phd-school-in-pictures/")[_Illustrated Guide to a PhD_] shows this better than any university handbook: your job is to push a tiny bump into the boundary of human knowledge. #sorry
+Nobody has the answer or solution, and most of the the time your advisor isn't even sure the problem can be solved (or if it is even worth solving).
+Matt Might's two-minute #link("https://matt.might.net/articles/phd-school-in-pictures/")[_Illustrated Guide to a PhD_] demonstrates this well: your PhD job is to push a _tiny_ bump into the boundary of human knowledge.
 
 #polite-vs-real(
-  [A PhD program provides structured coursework and mentored research culminating in an original doctoral dissertation over approximately five years. #sorry],
-  [A PhD is a 5--7 year apprenticeship in becoming an independent researcher. Nobody is going to push you to finish. Roughly a third of STEM PhD students never graduate---usually not because they aren't smart enough, but because they keep waiting for someone to tell them what to do. #sorry],
+  ["A PhD program provides structured coursework and mentored research culminating in an original doctoral dissertation over approximately five years."],
+    [A PhD in CS is a 5--7 year of grunt work where you will be largely on your own to figure out "you": your strengths and weaknesses, your research interests, your disseration topic, your working style, your relationship with your advisor and labmates, and your life.
+
+        Roughly a third of STEM PhD students never graduate---not because they aren't smart enough, but because they can't adapt to the unstructured, self-directed nature of research.],
 )
 
-To calibrate your expectations early:
-- The #link("https://ncses.nsf.gov/surveys/earned-doctorates/2024")[NSF Survey of Earned Doctorates] and CRA data put the median time-to-degree in computing closer to *6--7+ years* from the start of grad school (especially if you do internships or pick up an MS along the way). Five years is doable, not automatic. #sorry
+
+#note-block[
+    - The #link("https://ncses.nsf.gov/surveys/earned-doctorates/2024")[NSF Survey of Earned Doctorates] and CRA data put the median time-to-degree in computing closer to *6--7+ years* from the start of grad school (especially if you do internships). Five years is doable,  but not the norm for CS PhDs.
 - The #link("https://cgsnet.org/project/minority-attrition-and-completion-in-stem-doctoral-programs")[Council of Graduate Schools] reports 10-year STEM PhD completion rates around *55--65%*. Some people leave for good reasons (a great job offer, or realizing they don't like research), and others leave for avoidable ones (bad advisor fit, drifting for years without a project, burnout). #sorry
+]
 
-I mention those numbers not to scare you, but so you take ownership of your PhD from Day 1 instead of assuming the department will carry you to graduation. #sorry
+I mention these numbers not to scare you, but to make sure you understand that a PhD is _not_ like anything you have done before, and in fact, quite opposite to your previous academic experience.
 
-== The 4.0 GPA Trap <sec:gpa-trap>
+== Don't be Proud of that 4.0 GPA <sec:gpa-trap>
 
-Nobody cares about your PhD GPA. #sorry
+Nobody cares about your PhD GPA!
+When you apply for research internships, postdocs, industry research jobs, or faculty positions later, nobody is going to compare your 3.95 against someone else's 3.60.
+They will look at your papers, your code and tools, your letters of recommendation, and your talk. And if you're going for software developing industry jobs, they will just care that you have a PhD and can code well.
+
+
+//In some cases, telling your advisor you have a 4.0 GPA is not going to impress them, and in fact might make them unhappy that you are spending so much time on coursework instead of research, especially when you are not doing well in research yet.
+
 
 Obviously, don't fail your classes and get put on academic probation.
-Most CS departments require something like a 3.0 or 3.2 minimum GPA to stay in good standing and keep your assistantship.
-Meet that bar comfortably and pass your required courses. #sorry
+Most CS departments require specific GPA thresholds or letter grades in core courses (e.g., B+) to maintain good standing.
+But these appear to be quite easy for most PhD students, so just do enough to get through coursework cleanly and focus on research.
 
-Beyond that, a 4.0 GPA buys you almost nothing.
-When you apply for research internships, postdocs, industry research jobs, or faculty positions later, nobody is going to compare your 3.95 against someone else's 3.60.
-They will look at your papers, your code and tools, your letters of recommendation, and your talk. #sorry
 
-#from-roars(title: "From the ROARS Lab: Why a 4.0 Makes Me Suspicious")[
-  In my advising guide, I say this plainly: *if you are my PhD student and you get a 4.0 GPA in your classes, I might question why you are spending so much time on coursework instead of research.* #sorry
 
-  I rarely ask about coursework or grades from my PhD students.
-  In fact, if a student is doing great in classes while struggling in research, I take that as a warning sign---they may be using coursework as a way of coping because classes feel structured and familiar, whereas research feels messy.
-  Just do enough to get through coursework cleanly and focus on research. #sorry
+#from-roars(title: "ROARS Lab: Why a 4.0 Makes Me Suspicious")[
+  In my advising guide, I say this plainly: *if you are my PhD student and you get a 4.0 GPA in your classes, I might question why you are spending so much time on coursework instead of research.* 
+
+    I rarely ask about coursework or grades from my PhD students.
+    In fact, if a student is doing great in classes while struggling in research, I take that as a warning sign---they may be using coursework as a way of coping because classes feel structured and familiar, whereas research is more uncertain. [Of course if you are doing well in both, then that's great (though again I don't care about your GPA, but at least I won't question your priorities).]
+
+    
 ]
 
 #paragraph[How to Use Courses Practically][
