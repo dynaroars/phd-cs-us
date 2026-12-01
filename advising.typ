@@ -431,7 +431,7 @@ Sort of.
 Due to office space limitations, my students are sharing space with other SWE PhD students.
 There are advantages of that as you get to interact with more people outside our lab.
 
-== Do students often work late? \[Often / only before conference deadlines.\]
+== Do students often work late? \[Often / only before conference deadlines.\] <sec:work-late>
 
 We work late mostly before the conference deadline.
 I also stay up quite late to chat with students if they need.
@@ -440,7 +440,7 @@ Though it really does not matter to me when you work as long as you are producti
 Work-life balance is a strange thing in CS research.
 During paper deadlines, we work very hard and long hours—and I do expect my students who are involved in the paper to do so as well.
 But outside of deadlines, we have a lot of flexibility, e.g., feel lazy and want to take a break for several days?
-No problem.
+_No problem._
 I don't care and you don't even have to tell me (in fact, you should not tell me!).
 In short, creativity comes from freedom and flexibility, and in this regard, I give my students a lot of freedom.
 
@@ -497,7 +497,6 @@ But if you want to do an engineering internship, I will support you as well.
 
 #strong[Time off]: Academia is flexible and I am flexible with my students (as long as they get their work done).
 However I expect my students to be in the lab at least 3 days a week (part of school requirement otherwise they will lose their space, which I think is fair).
-But if they need to take time off (e.g., health appointments, personal/family events), they can always tell me and do so.
 
 #strong[Lab dinner/gathering]: Usually twice a semester (e.g., #link("https://photos.google.com/share/AF1QipNMHIvnSmq5bjer6I6r1Ddb4yiBt3jgq4yrA7q5lSmo4ePHfmiXhXqhk8IhKf47lA?key=SkJhMjZtYmoyT1Q2aW1ERGpRa2VTclZrbzJVLUpR")[group gathering] at the beginning and the end of a semester and during Thanksgiving).
 Once a year we also hang out with other labs at Round One (bowling and arcade).
