@@ -23,6 +23,7 @@ Resources for getting started, working with an advisor, doing and sharing resear
 - [The Illustrated Guide to a PhD](https://matt.might.net/articles/phd-school-in-pictures/) — Matt Might.
 - [Advice to a Beginning Graduate Student](https://www.cs.cmu.edu/~mblum/research/pdf/grad.html) — Manuel Blum.
 - [Expectation setting](https://www.eugenevinitsky.com/posts/expectation-setting/) — Eugene Vinitsky on discussing goals and working arrangements with an advisor.
+- [SCS Doctoral Advising Values](https://www.cs.cmu.edu/education/phd/doctoral-advising/values) — Carnegie Mellon School of Computer Science’s paired commitments for PhD advisers and students on communication, credit, boundaries, and support; CMU-specific, useful for framing expectations with your own advisor.
 - [Graduate student mentoring guide and shared-expectations templates](https://rackham.umich.edu/faculty-and-staff/resources-for-directors/mentoring/) — Michigan Rackham Graduate School.
 - [Support when changing advisors](https://rackham.umich.edu/about/directory/graduate-student-and-program-consultation-services/transitional-support-for-change-of-advisors/) — Michigan Rackham’s example of a departmental transition process.
 - [Advocacy services at Cornell](https://gradschool.cornell.edu/policies/advocacy-services/) and [DoingWell at MIT](https://doingwell.mit.edu/support-3/) — examples of campus advocacy, counseling, and well-being services.

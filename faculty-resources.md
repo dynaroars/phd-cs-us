@@ -22,6 +22,7 @@ Resources for starting a faculty position, building a research group, advising a
 - [A guide to setting up and managing a lab at a research-intensive institution](https://link.springer.com/article/10.1186/s12919-021-00214-7) — practical advice on hiring, budgeting, and leadership. (updated Jun 2021)
 - [Managing a Research Group](https://research.columbia.edu/managing-research-group) — Columbia’s guidance on building and managing a group.
 - [Faculty Guide to Advising Research Degree Students](https://gradschool.cornell.edu/home/resources/faculty-guide-to-advising-research-degree-students/) — Cornell’s advice on expectations, feedback, and student progress.
+- [Student Expectations](https://paulgazzillo.com/expectations/) — Paul Gazzillo’s ground rules for PhD students in his UCF lab, covering lab notebooks, meeting preparation, software engineering, and communication; use it as an example when writing your own expectations document.
 - [Entering Mentoring](https://cimer.wcer.wisc.edu/mentor-mentee-training/entering-mentoring-training/) — CIMER’s research mentor training approach.
 - [Shared expectations and mentoring templates](https://rackham.umich.edu/faculty-and-staff/resources-for-directors/mentoring/) — Michigan Rackham materials for advisor and student conversations.
 - [Supervising doctoral students in France, part 1](https://journals.openedition.org/echogeo/22889) and [part 2](https://journals.openedition.org/echogeo/23589) — perspectives on doctoral supervision and working conditions, in French.
