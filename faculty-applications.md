@@ -10,6 +10,7 @@ A guide to the computer science faculty job market in the United States. Start b
 
 - [Fall Jobs Post 2026](https://blog.computationalcomplexity.org/2026/11/fall-jobs-post-2026.html) — Lance Fortnow’s annual outlook on the faculty job market, focused on theoretical computer science, with application advice and links to theory, CRA, and ACM job boards (November 2026). (updated Nov 2026)
 - [CRA Taulbee Survey](https://cra.org/resources/taulbee-survey/) — data on computing doctoral enrollment, degree production, and employment. (updated Sep 2026)
+- [Charting Your Path to a Teaching-Focused Faculty Career](https://cra.org/crae/career-landscape-workshop) — CRA-E’s free virtual workshop series for graduate students, postdocs, and industry professionals considering teaching-focused computing roles, with faculty panels on the career landscape, preparation, and applications; check the yearly pages for registration and past session recordings. (updated Apr 2026)
 - [CRA teaching faculty resources](https://cra.org/teaching-faculty/) — hiring and evaluation practices for teaching-focused computing roles. (updated Aug 2018)
 - [CRA Career Center](https://careercenter.cra.org/) — computing research job listings.
 - [ACM Career and Job Center](https://jobs.acm.org/) — computing positions across academia and industry.
