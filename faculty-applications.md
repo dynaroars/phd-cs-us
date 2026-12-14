@@ -57,6 +57,7 @@ A guide to the computer science faculty job market in the United States. Start b
 ## Offers and negotiation
 
 - [Academic job offers](https://capd.mit.edu/resources/academic-job-offers/) — MIT on comparing offers and evaluating institutional fit. (updated Apr 2026)
+- [Academic Job Offer and Salary Negotiations](https://grad.uw.edu/advice/academic-job-offer-and-salary-negotiations) — Briana K. Randall of the UW Career Center, published by the University of Washington Graduate School, on researching fair salaries, prioritizing requests, and getting the final terms in writing. (updated Oct 2023)
 - [Negotiating a research startup package](https://career.ucsf.edu/sites/g/files/tkssra15591/files/PDF/ResearcherNegotiatingStartupPackage.pdf) — a worksheet for turning a research plan into a budget. (updated Sep 2019)
 - [Tenure-Track Faculty Job Offer Negotiation Guide](https://careerdevelopment.princeton.edu/guides/internships-jobs/faculty-job-offer-negotiation) — Princeton’s walkthrough of preparing for a negotiation and reviewing written terms.
 - [What you can negotiate for a faculty position](https://career.ucsf.edu/gsp/what-you-can-negotiate-faculty) — UCSF’s examples of startup funds, staffing, equipment, space, and teaching arrangements.

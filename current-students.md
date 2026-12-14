@@ -60,6 +60,7 @@ Resources for getting started, working with an advisor, doing and sharing resear
 - [Ten Simple Rules for Mathematical Writing](https://www.mit.edu/~dimitrib/Ten_Rules.html) — Dimitri Bertsekas. (updated Jan 2026)
 - [ICML reviewer tutorial](https://icml.cc/Conferences/2022/ReviewerTutorial) and [CVPR reviewer guidelines](https://cvpr.thecvf.com/Conferences/2026/ReviewerGuidelines) — conference examples. (updated 2026)
 - [How to write a good CVPR submission](https://billf.mit.edu/wp-content/uploads/2014/02/cvprPapers.pdf) — Bill Freeman. (updated Nov 2024)
+- [How to write a technical paper or a research paper](https://homes.cs.washington.edu/~mernst/advice/write-technical-paper.html) — Michael Ernst on stating a paper’s main point, choosing what to include, getting feedback, and responding to reviews. (updated Jul 2024)
 - [How to be a good reviewer](https://web.archive.org/web/20260209110718/https://cvpr2022.thecvf.com/sites/default/files/2021-11/How%20to%20be%20a%20good%20reviewer-tutorials%20for%20cvpr2022%20reviewers.pptx.pdf) — archived CVPR 2022 reviewer tutorial slides. (updated Nov 2021)
 - [Notes on writing](https://people.csail.mit.edu/fredo/PUBLI/writing.pdf) — Frédo Durand. (updated May 2011)
 - [How to write a (hopefully good) paper](https://mri.beckman.illinois.edu/resources/good_paper.pdf) — Martin Vetterli. (updated Jan 2004)
@@ -68,6 +69,7 @@ Resources for getting started, working with an advisor, doing and sharing resear
 - [How to Write a Lot](https://www.apa.org/pubs/books/4441031) — Paul Silvia on making time for scholarly writing.
 - [ACM publications policies](https://www.acm.org/publications/policies) and [artifact review and badging](https://www.acm.org/publications/policies/artifact-review-and-badging-current).
 - [How to write a good review](https://sites.google.com/view/making-reviews-great-again/) — CVPR 2020 tutorial.
+- [How to Write a Great Research Paper](https://simon.peytonjones.org/great-research-paper/) — Simon Peyton Jones’s slides and video with seven suggestions, from writing early and identifying the key idea to listening to reviewers.
 
 ## Milestones and dissertation
 
