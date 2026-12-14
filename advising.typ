@@ -15,7 +15,7 @@
 #show heading: set block(above: 1.4em, below: 1em)
 
 #set smartquote(enabled: false)
-#show quote: it => block(stroke: green, inset: 1em, it.body)
+#show quote: it => block(stroke: green, inset: 1em, align(left, it.body))
 
 #show title: set align(center)
 #title[Advisor Guide: Answers to Common Questions]
@@ -74,7 +74,7 @@ Typically at any time I have 2–3 undergraduates working in the lab.
 My undergrads are often supported either through research grants (e.g., NSF REU and university funding) or hourly pay.
 I #strong[treat my undergrads as PhD students] by giving them flexibility to find solutions but also pushing them (#emph[way]) beyond their comfort zone to realize their potential.
 
-As examples, Linhan started as an undergrad at UNL and continued as a PhD student at GMU, KimHao published #emph[9 papers at top conferences and journals] as an undergrad at UNL, Stefania won the Outstanding Undergraduate Research Award at GMU, and Azan\-\-\-a first year freshman when joining our lab\-\-\-built #link("https://cspicks.roars.dev")[CSPicks] within just a week of joining.
+As examples, Linhan started as an undergrad at UNL and continued as a PhD student at GMU, KimHao published #emph[9 papers at top conferences and journals] as an undergrad at UNL, Stefania won the Outstanding Undergraduate Research Award at GMU, and Azan---a first year freshman when joining our lab---built #link("https://cspicks.roars.dev")[CSPicks] within just a week of joining.
 
 See the #link("https://roars.dev#people")[Roars People section] for current undergrad members.
 
@@ -113,7 +113,7 @@ My students---including undergrads---need to be self-motivated and take initiati
 
 For new students, I provide help with project directions and writing.
 As students become more senior and mature, I would gradually transition to a hands-off advisor.
-However, if I see new members capable of working independently from day one, I will let them do so from day one\-\-\-I don't get in the way of capable students.
+However, if I see new members capable of working independently from day one, I will let them do so from day one---I don't get in the way of capable students.
 
 Here's a real example from Discord.
 This was my response to a technical question from a new #emph[undergrad] who impressed me by building a solid prototype in their first few weeks:
@@ -159,7 +159,7 @@ This #link("https://photos.roars.dev/")[Google Photos album] shows some of our l
 == What does a group/lab meeting look like? \[Or other relevant meetings\]
 
 We start talking about our status, e.g., each person talks about their work for about 5 mins.
-This is inspired by the #link("https://mwhicks1.github.io/papers/score.pdf")[SCRUM method] used in the PLUM Lab at UMD.
+This is inspired by the #link("https://mhicks.me/papers/score.pdf")[SCRUM method] used in the PLUM Lab at UMD.
 
 Then we go in depth in some topic, e.g., a student might talk about some problem they are working on, show their computation on the board, or present results.
 Sometimes we read papers or look at some existing tools/techniques.
@@ -510,8 +510,8 @@ I encourage students to attend these to have fun and know other people.
 
 I am protective of my students.
 I can be hard on them when they do research with me, but I will stand up for them.
-Not only obvious cases like unfair treatment but also when I feel they need support, e.g., I would shield them from being overworked or being taken advantage of by others.
-My priority is the well-being of my students.
+Not only obvious cases like unfair treatment but also when I feel they need support, e.g., by shielding them from being overworked or being taken advantage of by others.
+
 
 == How do you deal with students who are struggling? Do you "let go" of students who are not making progress?
 
@@ -532,7 +532,7 @@ There are much more reliable indicators of a student's potential for research; L
 It doesn't have to be crazy thing (though it can be), but should be something that shows the student is a self-starter, has initiative, and can get things done.
 
 The quote below is a snippet from a LoR I wrote for my undergrad student to nominate her for an Outstanding Undergrad Researcher award.
-At that moment, she had not done much research, but her volunteer activities showed self-motivation and initiative, which impressed me so much that I hired her to be my undergrad researcher and then later nominated her for the award (which she did get\-\-\-Outstanding Undergraduate Researcher Award in 2025).
+At that moment, she had not done much research, but her volunteer activities showed self-motivation and initiative, which impressed me so much that I hired her to be my undergrad researcher and then later nominated her for the award (which she did get---Outstanding Undergraduate Researcher Award in 2025).
 // Note that the last sentence is a bit of self-deprecating humor: her pure altruistic work puts her in a different league, one that even NSF CAREER recipients, including myself, feel inadequate.
 // The award committee apparently agreed, as she won out of many nominees.
 
@@ -605,18 +605,18 @@ So we are open to exploring different venues and formats; we just don't submit p
 If the reviews are very negative (e.g., not even a borderline), we should just #strong[withdraw the paper].
 This saves both ours and the reviewers' time.
 However, even if we withdraw, we should still  #strong[thank the reviewers for their time and feedback] and say that we will withdraw the paper and try to address the concerns in the future.
-I am adamant about this\-\-\-whether we find the feedback useful or completely garbage, we will acknowledge and thank the reviewers for their time and feedback.
+I am adamant about this---whether we find the feedback useful or completely garbage, we will acknowledge and thank the reviewers for their time and feedback.
 
 In most cases, however, our papers are not so bad that everyone hates them (i.e., we don't submit papers when they are not ready as mentioned in @sec:community-feedback), so we often get to do a rebuttal.
 In those cases, the students, typically the main author(s), will draft the rebuttal (usually on shared Google Docs), and I will give feedback and revise the writing.
 There are many common and good practices (e.g., don't over-promise, don't be defensive, etc).
 But the most important thing to me is to treat rebuttal as an #emph[opportunity to improve the paper], and not to worry about the outcome or trying to please the reviewers.
 
-- #strong[Always acknowledge the reviewers' time and feedback], even if you think they are unreasonable or won't care (most likely they don't), but we need to do it because it's the right thing to do\-\-\-even if we really hate their questions and believe nothing will change their mind.
+- #strong[Always acknowledge the reviewers' time and feedback], even if you think they are unreasonable or won't care (most likely they don't), but we need to do it because it's the right thing to do---even if we really hate their questions and believe nothing will change their mind.
 
 - Don't do the rebuttal when we are emotionally upset (e.g., after reading the reviews).
   Take a break, calm down, and then come back to it.
-  #strong[The comments\-\-\-no matter how bad they initially seem\-\-\-typically have some truths in them] (e.g., if they ask a really "dumb" basic question, this could be because we assume too much and don't explain things well enough; if they don't like the problem, then may be because we didn't motivate it well enough or we submitted to the wrong venue, etc).
+  #strong[The comments---no matter how bad they initially seem---typically have some truths in them] (e.g., if they ask a really "dumb" basic question, this could be because we assume too much and don't explain things well enough; if they don't like the problem, then may be because we didn't motivate it well enough or we submitted to the wrong venue, etc).
 
 - #strong[Don't try to find the champion and the defectors].
   This might be counterintuitive as it is often suggested to identify the reviewers who clearly like the paper and provide them with the ammunition to fight against the defectors.
@@ -665,18 +665,18 @@ It's worth noting that I apply the same thing for the kids in my Chess club: the
 // In many cases they attempt to install and run our code on their local machine but fail due to various reasons.
 // The most frustration part is that we can easily show them how to fix the issues and run the code, but they don't communicate with us and after a few attempts they just give up and just give bad reviews.
 
-== What is your stand on AI usage in research? \[e.g., ChatGPT, Claude, etc.\]
+== What is your stand on AI usage in research? [e.g., ChatGPT, Claude, etc.]
 
 I integrate AI #emph[extensively] into my research, and I encourage my students to do so as well! It is a great tool that allows us to focus on the more important and creative parts of research, rather than spending time on tedious and repetitive tasks (e.g., writing scripts to run experiments, debugging). I have "vibe-coded" multiple projects, including #link("https://cspicks.roars.dev")[CSPicks] and #link("https://vietprofs.roars.dev")[VietProfs], which would not have been possible without AI tools. Thus, not only do I encourage my students, I also expect them to know and use AI tools to help with their research and productivity.
 
 However, I expect my students to understand the work and be responsible for it (e.g., so don't just use a couple of prompts and done).
-I #emph[do not] expect them to read AI generated code, I expect them to iteratively interact with AI to understand how things work (the algorithm or technique behind the code). As example, for #strong[CSPicks] or #strong[VietProfs], while I don't read the AI-generated code, it took me hundreds of iterations with AI to get things designed and built to my liking, and even then I still actively work on improving them and adding new features.
+I #emph[do not] expect them to read AI generated code, but I expect them to iteratively interact with AI to understand how things work (the algorithm or technique behind the code). As example, for #strong[CSPicks] or #strong[VietProfs], while I don't read the 10K+ generated Typescript code, it took me hundreds of iterations with AI to get things designed and built to my liking, and even then I still actively work on improving them and adding new features.
 
-Furthermore, as AI often makes mistakes and we cannot manually check all the code or proofs, we should aim to formalize our implementation and specifications and use a proof assistant like Lean to check the correctness of the code and proofs (nothing is guaranteed as Lean implementation itself can be buggy, but at least it is a lot more reliable than human!).
+Furthermore, at least for our research prototypes in softare verification and program analysis, as AI often makes mistakes and we cannot manually check all the code or proofs, we should try to formalize our implementation and specifications and use a proof assistant like Lean to check the correctness of the code and proofs (nothing is guaranteed as Lean implementation itself can be buggy, but at least it is a lot more reliable than human!).
 
-Compared to coding, I do not use AI for writing as much, mostly to help with ideas and structure, but I often rewrite the content in my own words.  Thus, while I encourage students to use AI to help with writing, I expect them to actually read and understand the content and #emph[rewrite] to make it "theirs" (and also to avoid the AI generic flowering writing style).
-For my own writing,  after each paragraph drafted with AI, I put a *#raw("sorry")* (a Lean thing indicating something is not yet fully done) to 
-remind me that I still need to work through that paragraph: reread it carefully, edit it, and usually rewrite pretty much the whole thing in my own words.
+Compared to coding, I do not use AI for writing as much, mostly to help with ideas and structure, but I often rewrite the content in my own words.  
+Thus, while I encourage students to use AI to help with writing, I expect them to actually read and understand the content and #emph[rewrite] to make it "theirs" (and also to avoid the AI generic flowering writing style).
+For my own writing,  after each paragraph drafted with AI, I put a *#raw("sorry")* (a Lean thing indicating something is not yet fully done) to  remind me that I still need to work through that paragraph: reread it carefully, edit it, and usually rewrite pretty much the whole thing in my own words.
 Only after doing that do I remove the #raw("sorry") for that paragraph.
 
 Interestingly, I use AI extensively these days, but at the same time try to find time to "retreat" from AI and do some "old-school" research, e.g., reading on printed papers, writing in pure Emacs without any AI assistance, and actually learning new programming languages like Lean by manually writing code and compile them.
@@ -687,3 +687,5 @@ Interestingly, I use AI extensively these days, but at the same time try to find
 - #link("https://ideal.umd.edu/blog/Prospective-Students-FAQ")[IDEAL Lab's answers]
 - #link("https://www.qlou.org/advisor_guide.html")[Qian Lou's answers]
 - #link("https://blog.ml.cmu.edu/2020/03/02/questions-to-ask-a-prospective-ph-d-advisor-on-visit-day-with-thorough-and-forthright-explanations/")[Andrew Kuznetsov]
+- #link("https://shomir.net/advising_faq.html")[Shomir Wilson's Guide for Joining My Lab]
+

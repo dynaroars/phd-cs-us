@@ -316,6 +316,13 @@ So far I have tried to convince you that getting into a CS PhD program in the US
 
 #paragraph[The real cost is opportunity cost][The tuition and stipend are covered (@chap:funding), so the financial cost to you is roughly zero---in fact you get paid (this makes medical students go crazy!). The real cost is _opportunity cost_: the difference between a PhD stipend (@sec:ra-cost) and what you could earn as a software engineer over those same 5--7 years, which can easily add up to several hundred thousand dollars. People who are happy they did a PhD almost always say it was because they wanted the _work_ (research), not because of the salary afterward.]
 
+// TODO(AI): Update the opportunity-cost nuance for today's job market:
+// - Entry-level SWE hiring has tightened partly due to AI coding tools/automation,
+//   so the "PhD vs. easy high-paying SWE job straight out of undergrad" trade-off
+//   is more nuanced than it was 5 years ago (opportunity cost is still real, though).
+// - Meanwhile, demand for researchers who can tackle open-ended problems or build,
+//   verify, and evaluate AI systems remains strong.
+
 #paragraph[Alternatives to consider][
 - *Industry directly.* If you mainly want to build things and earn well, a strong undergrad or MS plus a good portfolio (@sec:personal-website) is often enough.
 - *A terminal MS (@chap:ms), then industry.* A good way to deepen your skills and credentials without committing to research.
@@ -360,6 +367,13 @@ Job-wise, a CS PhD is the standard credential for positions where doing research
 
 In short, a PhD in CS is not just a degree, it is a *journey* that transforms you into a researcher. You will learn how to think critically, solve problems, deal with adversity, and work independently. You will also learn how to write and "sell" your work, collaborate with others, and effectively communicate your ideas. In the end, you will know about your research topic more than *anyone* else in the world, including, in many cases, your advisor! This is a scary thought, but it is also exciting and rewarding.
 
+// TODO(AI): Add a short note on how a CS PhD is shifting in the age of AI agents
+// (see also ai-in-research.typ):
+// - When AI agents can already write boilerplate code, run experiment scripts, and
+//   draft text, the value of a PhD shifts even further from "typing code" to
+//   research taste: framing the right problem, designing rigorous evaluations,
+//   spotting when models/results are wrong, and owning deep foundations.
+
 
 === CS Fields and Areas <sec:fields-and-areas>
 
@@ -401,6 +415,14 @@ ML includes Supervised/Unsupervised Learning, Reinforcement Learning, and ML The
 AI traditionally includes Planning, Reasoning, and Robotics (though many of these are now distinct fields).
 Some areas are growing so large that they are becoming fields in their own right. ML, for instance, originated within AI but is now widely regarded as a standalone field.]
 
+// TODO(AI): Add a tip on "AI/ML" vs. "AI + X" when choosing a field to apply to:
+// - Almost every CS field now touches AI/LLMs (AI4SE, Formal Verification for AI,
+//   Systems for ML, Security of LLMs, HCI for AI).
+// - Applying blindly as pure "AI/ML" puts you in the most brutally oversubscribed
+//   applicant pool (@sec:why-rejected); targeting an adjacent field that uses or
+//   studies AI often gives much better admission odds, funding, and more durable
+//   problems than chasing trendy LLM-wrapper work.
+
 #paragraph[Topics and Projects][Finally, we have _research topics_, which refer to concrete problems or techniques within an area. For instance,
  Model Checking or Theorem Proving in Formal Verification, and Mutation Testing, Test Prioritization, or Symbolic Execution in Software Testing.
 
@@ -408,7 +430,7 @@ Some areas are growing so large that they are becoming fields in their own right
 At the finest granularity, a research _project_ or dissertation focuses on a specific question within a topic (or cross-topics and even cross-areas). For example: _"How can symbolic execution be applied to generate high-coverage test cases for deep neural networks?"_
 ]
 
-#example-box[
+#example[
 For example, my own #link("https://roars.dev")[research profile] can be structured as:
 - *Discipline:* Computer Science
 - *Fields:* Software Engineering and Formal Methods
@@ -440,7 +462,7 @@ The first two years are typically spent taking coursework (somewhat equivalent t
 
 Within these 5--7 years, CS PhD students sometimes take a "leave of absence" for 1--2 semesters or for a summer to do internships at companies and research labs.
 
-#example-box[
+#example[
   I started my PhD with an MS, and it took me 7 years (Fall '07--Fall '14). I spent 9 months doing an internship at the #link("https://www.nrl.navy.mil")[Naval Research Lab]. My PhD did take a bit longer than usual, but it allowed me to explore new research areas and topics (and I had quite a bit of fun, including meeting my future wife).
 ]
 
@@ -465,7 +487,7 @@ For example, if you have taken a class on algorithms, even an online course from
 
 In summary, you _do not need_ to have CS or STEM degree or even have taken formal CS courses to apply for a CS PhD. You just need to show that you have this essential knowledge, for example through the ways mentioned above. Many universities are well aware that incoming graduate students might not have all the technical background, so they often have _“bridge”_ courses to help students catch up. For example, GMU has four bridge courses corresponding to the four core areas above that incoming students can take to catch up on their CS knowledge.
 
-#example-box[
+#example[
   I would advocate for a non-STEM student who shows they have a strong drive for CS by studying core CS knowledge through various channels (e.g., self-study through online courses and participating in open-source projects). 
   
   I have seen many students with non-CS backgrounds who are very successful in CS PhD. I also have  seen many students with CS backgrounds who are not successful in a CS PhD. So it is not about your background; it is about your drive and passion for CS research.
@@ -482,21 +504,21 @@ However, an MS _can help_ admission if it gives research experience or is from a
 Some professors prefer students with an MS since they have more experience and are more mature. But this is not a requirement, and many professors are happy to take students without an MS.
 Moreover, if you have an MS, then some coursework _might_ be transferred for course credit, which _might_ save some time. But in general, don't count on finishing earlier just because you have an MS.
 
-#example-box[
+#example[
   I started my PhD with an MS in CS from a US university. The MS helped me gain research experience, but I still had to retake courses because I did my MS at a different university. So in the end, I did not save any time because of the MS.
 
   In general, don't worry if you don't have an MS. But also don't feel that you wasted your time if you have an MS, as it can help you in research.
 ]
 
 
-=== Can I Apply for PhD in CS for the Spring or Summer? <sec:apply-spring-summer>
+=== Can You Apply for a CS PhD in the Spring or Summer? <sec:apply-spring-summer>
 Most students apply to start their PhD in the Fall. This means they submit their application around December, receive admission decisions (@chap:accepted) sometime in the Spring, and officially begin their PhD in the Fall (usually late August).
 
 Fall---the start of the #gls("AY")---is the most common time to begin PhD programs in the US, and many universities _only_ accept new PhD students in the Fall. Importantly, applying for the Fall gives you access to funding opportunities (@chap:funding) that are available only for Fall admits, such as TAships (@sec:ta) and some fellowships.
 
 However, many universities also accept PhD students in the Spring or Summer, especially when you have a specific advisor who can fund you through an RAship (@sec:ra). This is less common, and you may lose funding opportunities that are available only for Fall admits.
 
-#example-box[
+#example[
   GMU allows PhD students to start in the Spring, but it is usually not recommended. Two of my PhD students started in the Spring because I had funding to support them right away. In general, a student can start in the Spring or even Summer only if an advisor already has RA funding for them. Students who do not start in the Fall may also lose benefits reserved for Fall admits, such as a first-summer stipend. So, it is possible, but I do not recommend aiming for it.
 ]
 
@@ -588,12 +610,12 @@ PhD adcoms typically include assistant professors (@sec:faculty-types), partly b
 
 Each application is assigned to about three #gls("adcom members",first: false), who independently evaluate your profile and then reach a consensus. They consider factors such as #glspl("LOR"), #gls("SOP"), research experience, GPA, test scores, and interviews. (see @part:application).
 
-#example-box[
+#example[
   At GMU, we usually admit full-time PhD candidates with funding (@chap:funding) or reject them. In rare cases, we admit without funding if the student has external support (e.g., government or fellowship). We justify our decision (@sec:ievaluate) with a summary of your application, listing strengths (e.g., well-known school) and weaknesses (e.g., generic LORs).
 ]
 
 
-=== How Applications Are Assigned to Adcom Members? <sec:applications-assigned>
+=== How Are Applications Assigned to Adcom Members? <sec:applications-assigned>
 // \sectioninfo{Adcom members only review applications assigned to them (typically matching their expertise) and rarely get involved in other applications}
 
 
@@ -651,7 +673,7 @@ I read strong, specific LORs carefully and skim generic ones. _"The student earn
 
 #paragraph[Stage 4: Standing Out][The key to a successful application is standing out from the crowd (@sec:stand-out). You need to be standing out somehow, e.g., unusually strong research, a trusted and revealing letter, a striking technical achievement, clear resilience, or an excellent match with a faculty member (in which case I might pass the file to that faculty member for a second opinion). If I cannot find such a reason, the application is likely to be rejected even if nothing is obviously wrong.]
 
-#example-box[Suppose I open a file from an applicant at a university I do not know. The GPA is 3.6: fine, it passes the university minimum, but doesn't mean much to me (note that even 3.9 or 4.0 also does not mean much, unless it's from a very selective school that I recognize then I will make a note about it).  The transcript has solid CS and Math grades: _no red flag_. The CV lists several IEEE papers that I don't recognized: _Noted, hope they will be mentioned in the SOP or LOR_. One letter says only that the student excel in a class: _generic, don't care_. A second letter describes how the student found a flaw in the original experiment, rebuilt the evaluation, and drove the resulting paper: _now I am paying attention_. The SOP explains that work clearly, result in publications, and connects it to two active faculty in our department: _now I have a case to make_.
+#example[Suppose I open a file from an applicant at a university I do not know. The GPA is 3.6: fine, it passes the university minimum, but doesn't mean much to me (note that even 3.9 or 4.0 also does not mean much, unless it's from a very selective school that I recognize then I will make a note about it).  The transcript has solid CS and Math grades: _no red flag_. The CV lists several IEEE papers that I don't recognized: _Noted, hope they will be mentioned in the SOP or LOR_. One letter says only that the student excel in a class: _generic, don't care_. A second letter describes how the student found a flaw in the original experiment, rebuilt the evaluation, and drove the resulting paper: _now I am paying attention_. The SOP explains that work clearly, result in publications, and connects it to two active faculty in our department: _now I have a case to make_.
 ]
 
 #paragraph[Stage 5: Entering Recommendations][At GMU, my recommendation is usually either rejection or admission with full funding, commonly a GTA (@chap:funding). I may nominate an exceptional applicant for a Presidential Fellowship. Although the system offers options such as provisional or unfunded admission, I rarely use them: in my view, we should either support a full-time PhD student or not admit them.]
@@ -659,7 +681,7 @@ I read strong, specific LORs carefully and skim generic ones. _"The student earn
 #paragraph[Interviews are often recruiting, not screening][I do _not_ need an interview to recommend admission. If I ask to chat, it is often because I am considering advising or recruiting the student, not because every applicant must pass another formal round (@sec:interviews). Other disciplines and some CS departments use interviews differently (@sec:adcom-discuss).]
 
 
-=== Direct Admit vs Committee Admit <sec:direct-vs-committee>
+=== Direct Admit vs. Committee Admit <sec:direct-vs-committee>
 
 Discussions on Reddit and Discord on graduate admissions often mention _"direct admit"_---the student is "directly admitted" by an individual faculty vs _"committee admit"_---the student is admitted by the adcom committee.  Answers to these questions---often from applicants who are not familiar with the admission process---make it sound more mysterious than it actually is.
 
@@ -726,22 +748,21 @@ Some programs also waive the fee if applicants attend their open house or inform
 ]
 
 
-== Caution: It is a lot harder to get into a CS PhD program nowadays <sec:harder-now>
+== Caution: It Is a Lot Harder to Get Into a CS PhD Program Nowadays <sec:harder-now>
 
 Getting into a CS PhD program has always and will always be competitive. However, it is now _much harder_ than it was 5 years ago, and even more so than 10 years ago. IMO, this is due to three emerging trends:
 
 + *Lack of TA resources due to low enrollment*: CS students graduating without jobs are now common, which discourages students from pursuing a CS degree, especially at the undergraduate and MS levels where students often have to pay tuition and do not get funded.  
 
-  This has led to an _alarming decline in enrollment_, putting many programs in "survival mode" and forcing them to cut back on student supports, such as 
-  _significantly reduction in TA positions for PhD students_. 
+  This has led to an _alarming decline in enrollment_, putting many programs in "survival mode" and forcing them to cut back on student supports, such as _significantly reduction in TA positions for PhD students_. 
   
 + *More difficult to get funding for faculty*: In recent years, federal funding for research, such as from NSF or NIH, has been declining. Some areas of research are no longer deem necessary or relevant, and thus are not funded. 
 
   This means that faculty have less research funding to fund new PhD students (e.g., as RAs). More generally, when things become uncertain, faculty are more cautious about taking on new students, especially if they are not sure whether they can fund them. 
   
-+ *AI/ML can replace students in many areas*: AI/ML is now capable of doing many tasks that students used to do, e.g., writing code, analyzing data, and even writing papers. 
++ *AI/ML can replace students in many areas*: AI/ML is now capable of doing many tasks that students used to do, e.g., implementing code, running experiments, analyzing data, and even writing papers. 
 
-  One of the main tasks of a PhD student is to help a faculty member carry out their research ideas (e.g., implementing and evaluating them). Thus, as harsh as it sounds, if AI/ML can do that, then faculty may not invest their time and increasingly scared resources in students.  This is a new trend that is likely to continue in the future---the same way with software development and many other areas (e.g., tech companies are cutting back on hiring and even laying off employees because AI/ML can do their jobs).
+  One of the main tasks of a PhD student is to help a faculty member carry out their research ideas (e.g., implementing and evaluating them). Thus, as harsh as it sounds, if AI/ML can do that, then faculty may not invest their time and increasingly scared resources in students.  This is a new trend that is likely to continue in the future---the same way with software development and many other areas (e.g., tech companies) are cutting back on hiring and even laying off employees due to new technologies.
 
 
 
@@ -768,6 +789,11 @@ The committee considers many factors, but the most important are #gls("LOR", fir
 ) <fig:lor-comic>
 
 #gls("LOR",plural:true) are crucial for PhD because (i) they paint a picture of your research ability and potential from someone who has worked closely with you, and (ii) adcom trust the opinions of your LOR writers, who are usually faculty members or researchers who have the expertise and reputation to evaluate your research ability (@sec:LOR-writers).
+
+// TODO(AI): Emphasize why LORs matter *even more* in the age of AI:
+// - Because applicants can now use LLMs to polish SOPs, CVs, websites, and cold
+//   emails, a candid, specific LOR from a researcher who actually watched you
+//   think, debug, and push back on bad ideas is one of the last unfakeable signals.
 
 
 === LOR Writers <sec:LOR-writers>
@@ -813,14 +839,14 @@ Thus it might be a good idea to directly ask if the prof. is willing to write a 
 ])
 
 
-==== LoRs From Dept Chair, Dean, or Supervisor at Work <sec:admin-letters>
+==== LORs from Dept Chair, Dean, or Supervisor at Work <sec:admin-letters>
 
 Many students, especially international applicants, try to get LORs from high-ranking administrators in their universities such as department chair/head, dean, or director. The students never worked with these people (they might take a class or so with these profs), but mistakenly believe that these LORs are valuable due to the writer's high position in the university.
 However, as mentioned in @sec:generic-letters such a generic LOR has little value because the writer does not know you well and can talk in depth about your research ability. 
   
 Moreover, while being well-known and respected in your local university, these writers might not be very active in research, e.g., haven't published in recent years (@chap:research-achievements). Thus they might not be well-known and recognized by adcom members.  
 
-#example-box[
+#example[
   In my experience in reviewing applications from international students, letters from admin people are often generic and do not provide much value. 
   In many case, the letter reads like it was written by a student (@sec:self-letters), and thus is a #alert[red flag].
 ]
@@ -835,7 +861,7 @@ This is unfortunate but common, and if you are in this situation, you should fin
 
 
   
-==== Self-written Letters Are Bad <sec:self-letters>
+==== Self-Written Letters Are Bad <sec:self-letters>
 
 Many LOR writers ask students to write their own letters---a common practice in many countries. Unfortunately, such letters have _little value_ and are considered weak by reviewers---why can you not even find someone who cares or knows enough about you to write a candid personal reference letter?  Instead of the ref. writer talking about you, in it is you who write about yourself (and they just sign the letter). 
  
@@ -890,7 +916,7 @@ When you ask someone to write a letter for you, *you should always waive your ri
 
 If you do not waive your right, the letter writer may refuse or write a generic letter. Adcom reviewers may question a letter that is not waived—if you don't trust your writers, find someone else. In short, waiving your right is standard and respectful.
 
-#example-box[
+#example[
 If you ask me to write a letter and do not waive your right, I will refuse. I will explain why you should waive your right, but if you insist, I *will not* write for you.
 ]
   
@@ -903,6 +929,13 @@ Sometimes your writer will explicitly ask you for such information, but if not, 
 
 #tip-block[If your grading system is not standard in the US, or you are from a good school that is unknown outside your country, you can ask your reference writers to explain that in their letters. For example, the _Bach Khoa_ schools are among the top universities in Vietnam for STEM studies, but few people outside Vietnam know about them. So if you are from one, you should ask your reference writers to mention that.
 ]
+
+// TODO(AI): Add a note on AI-drafted generic LORs:
+// - Busy writers sometimes lean on LLMs to draft/polish LORs too, which produces
+//   painfully generic, over-inflated praise ("truly transformative, visionary
+//   researcher") that reviewers immediately tune out.
+// - Giving your writer concrete bullet points, numbers, and specific anecdotes
+//   (bugs you found, experiments you redesigned) keeps the letter grounded and real.
 
 ==== Reminding Your Writers <sec:remind-writers>
 
@@ -989,7 +1022,7 @@ You should also update them with the outcome of your application, regardless of 
 
 More generally, you should do the same for anyone who has helped you during the application process, such as profs. who provided advice, mentors who guided you, and friends and family who supported you.
 
-==== Will It Be Annoying If You Ask For Many Letters? <sec:many-letters>
+==== Will It Be Annoying If You Ask for Many Letters? <sec:many-letters>
 
 As mentioned in @sec:LOR-writing, I personally do not mind writing many letters for my students *once I have agreed to write for them* (@sec:LOR-writing). Profs. in general are used to writing many letters, especially during the application season. Moreover, once a letter is written, it can be _reused_ for multiple applications, so it does not take much time to submit the letter to different universities (no more than 5 minutes per submission).
 
@@ -1002,7 +1035,7 @@ For Vietnamese students, it's worth mentioning the #link("https://vef2.org/")[VE
 ]
 
 
-=== How Do I Write a LOR? <sec:LOR-writing>
+=== How I Write a LOR <sec:LOR-writing>
 #note-block[In this #link("https://www.reddit.com/r/gradadmissions/comments/1p0lkim/perspective_on_LORs_after_sending_a_big_batch/")[Reddit post], I provide my perspective about LORs and what I expect from my students when they ask me to write for them.  You can share this with your writers if you think it is useful. 
 ]
 
@@ -1010,16 +1043,16 @@ For Vietnamese students, it's worth mentioning the #link("https://vef2.org/")[VE
 
 If a student asks me to write letter for them, I will generally agree as I believe it is my responsibility. I will ask them to *waive their right* to see the letter (@sec:waive-right), and will not write if they do not do so.
 
-I will also let the student know if I cannot write a strong letter for them (e.g., I don't know them that well), and suggest they find someone else.  If they insist, then I will write for them. While I try to say something positive, e.g., the student is hardworking and receive good grades, the letter will still be short and weak (@sec:generic-letters). Usually it takes me about *5–10* minutes to write such a _"weak"_ letter.
+I will also let the student know if I cannot write a strong letter for them (e.g., I don't know them that well), and suggest they find someone else.  If they insist, then I will write for them. While I try to say something positive, e.g., the student is hardworking and receive good grades, the letter will still be short and therefore weak (@sec:generic-letters). Usually it takes me about *5–10* minutes to write such a _"weak"_ letter.
 
 Strong letters will require a lot more time and effort as it will be personalized.  While I have a general template for LOR (e.g., first paragraph talks about how I know the student, second paragraph talks about their research experience and potential, ..), it still can take me *half an hour or more* to write it.  I often ask the students to provide information (@sec:help-your-LOR-writers) and what they think I should highlight in the letter. They can also provide me their SOP (if they already have written one) so I can complement what they say with my own perspective.  I often do not share what I write with the students, just to keep it more genuine and honest.
 
 My letter always has the university letterhead and my signature.  While having a letterhead or signing the letter is *not required* (I never paid much attention to these when reading LORs), it makes the letter more official and professional.  
 This website has the template of the letter with letterhead and signature: #link("https://www.overleaf.com/read/xzyrxkdjfxsp#2a1f9e")[Overleaf template].
 
-I (and most profs.) often do not write a new letter or customize the letter for each application or school. Instead, I write you a LOR, which is customized for _you_, but can be used to apply for multiple schools (e.g., "Dear Admissions Committee", instead of "Dear _MIT_ Admissions Committee").
+I and most other profs. _do not_ write a new letter or customize the letter for each application or school. Instead, I write you a LOR, which is customized for _you_, but can be used to apply for multiple schools (e.g., the letter has "Dear Admissions Committee" but not "Dear _MIT_ Admissions Committee").
 
-Finally, I usually submit a letter for a student in *batch*—submit to all universities that student is applying to at the same time). Typically, each submission takes about 1–5 mins, depending on the application system.  I will also let the student know when I have submitted the letter, and ask if I miss any.
+Finally, I usually submit a letter for a student in *batches*, e.g., I submit all of their applications at once, and if they have more deadlines later, I will do them later. Typically, each submission takes about 1–5 mins, depending on the application system.  I will also let the student know when I have submitted the letter, and ask if I miss any.
 
 
 
@@ -1044,7 +1077,14 @@ Here we look at publications and other research experiences that can strengthen 
 The most concrete evidence of research ability is having *papers in reputable international conferences or journals*.
 Having published papers, especially at top venues, is a sign that you have been successfully involved in research.
 
-Publications are #highlight[never required] for PhD application. _However_, given the competitiveness of CS admission, they can significantly strengthen your application and _are becoming the norm_ for top PhD programs. Applicants admitted to top schools, especially in popular fields such as ML and NLP, often have multiple first-authored papers at top places. @fig:wu shows examples of applicants to Stanford CS PhD.
+Publications are #highlight[never required] for PhD application. _However_, given the competitiveness of CS admission, they can significantly strengthen your application and _are becoming the norm_ for top PhD programs, especially in the age of AI/LLM. Applicants admitted to top schools, especially in popular fields such as ML and NLP, often have multiple first-authored papers at top places. @fig:wu shows examples of applicants to Stanford CS PhD.
+
+// TODO(AI): Mention AI-slop inflation in publications/preprints:
+// - arXiv and lower-tier workshops are flooded with low-effort, AI-assisted
+//   "wrapper" papers. Simply having an arXiv preprint or workshop paper carries
+//   less weight than it used to unless the idea/evaluation is genuinely substantive.
+// - Reviewers increasingly expect you to defend every claim, experiment, and
+//   citation in anything you list (no hallucinated references or unverified results).
 
 #paragraph[Not the First Author][Being the #gls("first-author") typically means you own the work and therefore know the research well. However, it's *perfectly OK to be second or third or even last*. #gls("adcom members", capitalize: true) know it is difficult to publish a good paper, and so being a co-author is still a good sign about your research experience. In any case, especially when you're not the first author, you should explain the work and your contribution. Better yet, have your #gls("LOR") writers (@sec:help-your-LOR-writers) talk about your work and contributions in their letters.]
 
@@ -1077,12 +1117,13 @@ Note that local conferences and non-English journals or conferences do not carry
 
 === Work Experience
 
-Research experience at _well-known research laboratories_, such as Microsoft Research, can strengthen your application. The emphasis here is _research_ work, not software development or non-research work. For example, working at a FAANG (Facebook, Amazon, Apple, Netflix, Google) company as a software engineer does not count as research experience. While it can be helpful for MS applications (@chap:ms), software development, even at a top company, does not demonstrate your research ability and potential for a PhD program.
+Research experience at _well-known research laboratories_, such as Microsoft Research, can strengthen your application. The emphasis here is _research_ work, not software development or non-research work. For example, working at a FAANG (Facebook, Amazon, Apple, Netflix, Google) company as a software engineer that does not involve research does not count as research experience. While it can be helpful for MS applications (@chap:ms), software development, even at a top company, does not demonstrate your research ability and potential for a PhD program.
  Similarly, a LOR from your supervisor for non-research experience might not count much (@sec:admin-letters). So do not spend much time talking about development job in your #gls("SOP").
 
 
-Note that adcom reviewers might not be familiar with all research labs, especially those outside the US. For example, while VinAI is well-known in Vietnam and potentially in Asia, it might not be well-known in the US. So you or your #gls("LOR") writers should explicitly say something about them in your statement or ref. letter.  In general, if you did good research work, then you should mention that in your SOP and ask your supervisor to write about it in their LOR (@chap:LOR).
-
+#note-block[
+Adcom reviewers might not be familiar with all research labs, especially those outside the US. For example, while VinGroup is well-known in Vietnam and potentially in Asia for research, it might not be well-known in the US. So you or your #gls("LOR") writers should explicitly say something about them in your statement or ref. letter.  In general, if you did good research work, then you should mention that in your SOP and ask your supervisor to write about it in their LOR (@chap:LOR).
+]
 
 === Competitions <sec:competitions>
 
@@ -1114,7 +1155,7 @@ Finally, this is a simple but often overlooked task: *tailor your SOP to the ins
 #tip-block[
 Have your SOP reviewed by your LOR writers (@sec:help-your-LOR-writers) and professors, especially those who have served in adcom, or even postdocs or PhD students as they have been through this process.
 ]
-#example-box[*Jeff Erickson* (UIUC) through a #link("https://www.reddit.com/r/gradadmissions/comments/1owtfgl/comment/nosxvdm/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1")[Reddit post]][```
+#example[*Jeff Erickson* (UIUC) through a #link("https://www.reddit.com/r/gradadmissions/comments/1owtfgl/comment/nosxvdm/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1")[Reddit post]][```
 The main thing that I (and other CS faculty) look for in application statements is concrete evidence of research potential. I don't want you to *tell* me that you're excited/motivated/passionate about computer science research. I want you to *show* me your specific interests and your investment/commitment. I want your statement to *demonstrate* your technical background, self-awareness, clarity of thought, intellectual (and ideally emotional) maturity, independence, creativity, discipline, attention to detail, willingness to take risks, and understanding of what research actually is. (Hint: Not just more homework.) I want you to show enough investment in your specific research interests to describe them in credible technical detail.
 
   In particular, I do not want to read about how many programming languages you know, or stories about how you've been coding since the womb, or starry-eyed platitudes about how artificial intelligence is the best thing since sliced bread, or about your goal to be the next Geoffrey Hinton or Terry Tao. Nothing about your first trembling steps.
@@ -1188,7 +1229,7 @@ If you think your school has a strong reputation, mention it in your SOP with co
 
 Of course, if you're interested in working with Vietnamese, consider #link("https://vietprofs.roars.dev/?loc=US&field=Computer+%26+Information+Sciences&track=Tenure-line")[CS programs in the US that have Vietnamese professors].
 
-#example-box[
+#example[
   Sometimes PhD adcom in the US will share a document such as #link("https://github.com/dynaroars/dynaroars.github.io/wiki/Foreign-Top-Schools")[this one], which lists the top schools in several countries. We also ask other faculty and students if we think they know about the place. For example, when I was a postdoc at UMD, members of their CS PhD adcom asked me to evaluate applicants from Vietnam. During my time at UNL and now here at GMU, I have looked at Vietnamese applications (whether they are assigned to me or not) and provided input to their reviewers, e.g., X is the top tech school in Vietnam and so it should be _top_ instead of _unknown_ foreign, which makes a huge difference.
 ]
 #tip-block[*Deepak*:
@@ -1298,7 +1339,12 @@ It is a *good idea* to upload a writing sample, e.g., a paper you wrote, a repor
 
 A quick read through a writing sample can reveal a lot about your research work and writing skills, which sometimes are not well presented in your SOP or LORs. But of course if your writing sample is not good, then it can hurt your application. So make sure you upload something serious and well-written.
 
-=== Online Courses and Certificates (#highlight[Don't matter much]) <sec:online-courses>
+// TODO(AI): Add a brief warning for writing samples in the AI era:
+// - Don't upload an AI-generated report or unverified arXiv "slop" paper; faculty
+//   spot hollow AI writing and fabricated/sloppy citations quickly, and it hurts
+//   more than uploading nothing. Make sure you can defend every part of it live.
+
+=== Online Courses and Certificates (#highlight[Don't Matter Much]) <sec:online-courses>
 
 These do not carry much weight as they do not show research ability. We do not care much if you have taken an online Coursera AI course or have a professional certificate from Microsoft.
 However, as mentioned in @sec:non-stem, if you do not have a CS background, you might be able to use these to show you have sufficient CS knowledge.
@@ -1313,15 +1359,23 @@ Having popular projects or active contributions can really help you stand out (@
   Many students include LinkedIn (or Facebook and X/Twitter) profiles in their applications. While these might be common when applying for jobs, they are not useful for PhD application evaluation. Adcom members might not be familiar with LinkedIn (and might not want to visit a page that requires an account and login), so it is better to have something like a personal or project website, which is far more common and easier to access.
 ]
 
-#pagebreak()
+// TODO(AI): Mention both sides of AI for personal websites & GitHub projects:
+// - Good side: AI agents make building a clean academic site, interactive project
+//   demo, or dataset/leaderboard page a weekend task (no excuse to only link
+//   LinkedIn or have a broken page).
+// - Bad side: A GitHub packed with vibe-coded toy repos or spammy AI-generated PRs
+//   that you didn't actually read or understand is a red flag (maintainers and
+//   labs are drowning in AI slop PRs). Quality, real usage/stars, and genuine
+//   understanding matter far more than commit volume.
+
 == Using AI and LLMs in Your Application <sec:using-ai>
 
-As AI and LLMs (e.g., from OpenAI and Anthropic) become more popular, many students wonder if they could them to help with their application materials, especially statements. In particular, they worry if the university or adcom reviewers would check and penalize them for doing so.
+As AI and LLMs (e.g., from OpenAI and Anthropic) become more popular, many students wonder if they could use them to help with their application materials, especially statements. In particular, they worry if the university or adcom reviewers would check and penalize them for doing so.
 
 Honestly, nowadays it would be naïve to tell anyone, especially CS students, to ignore AI (I use these tools myself _extensively_ for everything). So the question is not whether you can use AI, but how to use it _properly_.
 
 
-#paragraph[How to Use AI][The key is to #highlight[use AI as an editor and brainstorming partner, not as a replacement for your own thinking]. For example, you should write the first draft yourself, in your own words, with your own examples. Then use AI to improve that draft. If you start from a blank page and prompt AI to _"write me an SOP for PhD CS,"_ you have already lost the one thing that makes an application stand out and become memorable---*you*.]
+#paragraph[How to Use AI][The key is to #highlight[use AI to help edit and brainstorm, not as a replacement for your own thinking]. For example, you should write the first draft yourself, in your own words, with your own examples. Then use AI to improve that draft. If you start from a blank page and prompt AI to _"write me an SOP for PhD CS ...."_ you have already lost the one thing that makes an application stand out and become memorable---*you*.]
 
  // Adcom members (@sec:adcom) read hundreds of essays, and AI-written SOPs have a recognizable flavor: generic enthusiasm, vague claims, flowery phrasing (_"I have always been deeply passionate about the ever-evolving landscape of..."_), and no _specific detail_ about _your_ research and story. A SOP like that is a kiss of death (@sec:kiss-of-death-sop) because it is instantly forgettable.
 
@@ -1335,11 +1389,24 @@ Honestly, nowadays it would be naïve to tell anyone, especially CS students, to
     _Hint_: AI-generated content reads very strangely and faculty is just too experienced in reading essays and SOPs from students to not notice it.  In addition, AI-checking technology is unreliable and inconsistent. For example, a checker might claim that 80% of an essay is AI-generated while another says it is 0%. So we cannot rely on these tools to determine if a statement is AI-generated or not. Finally, as mentioned, I think it is fine to use AI to help you improve your writing, so I do not see a reason to check or penalize students for using AI to help them write their SOPs.
 ]
 
+// TODO(AI): Expand @sec:using-ai beyond SOP editing & AI detectors:
+// - Good uses: (1) researching departments/faculty papers faster (summarizing
+//   recent papers, mapping connections to your background), (2) prompting an LLM
+//   to act as a harsh adcom reviewer ("tear apart my SOP: what lacks evidence?
+//   what sounds generic?"), and (3) running mock interview Q&A.
+// - Hallucination trap: NEVER trust AI to look up faculty names, affiliations, or
+//   paper titles without verifying---citing a hallucinated paper or a departed/
+//   emeritus prof (@sec:kiss-of-death-sop) is an instant red flag.
+// - Consider uncommenting/polishing the draft lines above (L1325-1328) on the
+//   recognizable AI boilerplate flavor ("ever-evolving landscape of...").
+// - Once ai-in-research.typ is published as a PDF (like advising.pdf), link to it
+//   here for students who want to learn how to use AI agents properly in research.
+
 
 #pagebreak()
 = After You Apply <part:after-apply>
 
-== Interview and The Waiting Game <chap:interview>
+== Interview and the Waiting Game <chap:interview>
 ////#chapter-opener([Getting an interview is typically a good sign; but no interview does not mean rejection.])
 
 #simpsons[Bart: "Are we there yet? Are we there yet? Are we there yet?"
@@ -1385,6 +1452,15 @@ You might be asked to talk about your research experience and interests and to r
 
 You should treat the interview as an informal chat. Prepare an _"elevator pitch"_ about your research experience and interests. You might also want to have a 5-minute presentation about your research. If a prof. asks you to read a paper, do it and be prepared to discuss it. You should also ask if you need to prepare for coding. Finally, the interview gives you an opportunity to ask questions, e.g., about the program and the professor's research.  You should definitely ask as it shows that you're interested.  See #link("https://roars.dev/phd-cs-us/advising.pdf")[some questions] you can ask about the #gls("advisor") and their advising style.
 
+// TODO(AI): Add a dedicated paragraph/caution on interviews in the AI era:
+// - Interviews as the "truth serum": Because AI can polish SOPs, CVs, cold emails,
+//   and even code/papers, live interviews matter *more* now. Expect profs to probe
+//   deeply into projects, papers, or GitHub PRs on your CV to verify you actually
+//   understand the design/math ("if you can't explain it live, you don't own it").
+// - Do NOT use real-time AI cheating overlays during Zoom interviews: reading off
+//   an LLM (awkward pauses, eyes scanning a second screen, robotic phrasing) is
+//   painfully obvious to faculty and is an instant rejection.
+
 ==== After the Interview
 
 #paragraph[Follow-Up Emails][If you had an interview and have not heard back, you can email to ask about the status of your application. See @sec:accept-postpone-decline for how to check status and follow-up emails.]
@@ -1398,7 +1474,7 @@ While in general it is good to get an interview, not getting one *does not* mean
 However, no interview usually means you are less likely to get a GRA (@sec:ra), which is typically offered by an individual faculty member. If they want you to do research with them, they will likely interview you first. If you have no interviews, your application (and GTA/fellowship funding) is decided by the adcom.
 
 
-=== Notification Timeline: Why Rejection Letters Are Sent So Late? <sec:late-rejection>
+=== Notification Timeline: Why Are Rejection Letters Sent So Late? <sec:late-rejection>
 // \sectioninfo{Grad programs often wait for accepted students to make their decisions, typically by \Gls{April15}, before sending out rejection letters.}
 
 //%"Just reject me already!" is a common sentiment among applicants.  Indeed, school will first send out admission offers to the top candidates. They do not send out rejection letters because there is still a chance that some of the top candidates will decline the offer. If they do, then the school will go to the next set of candidates and send out offers to them.  This process continues until all spots are filled.  This is why you might not hear back until late in the admission cycle.
@@ -1480,7 +1556,7 @@ Also, do not forget to update and thank LOR writers and others who have supporte
 ]
 
 
-=== Checking Status, Accepting, Postponing, and Decline Offers <sec:accept-postpone-decline>
+=== Checking Status, Accepting, Postponing, and Declining Offers <sec:accept-postpone-decline>
 
 Students often ask about what to do after they get an interview or an offer from a professor, e.g., if they can follow up to find out about their status, or is it OK to postpone or accept/reject offers?, and most importantly, how to do so without offending anyone. 
 
@@ -1548,7 +1624,7 @@ It is #emph[unlikely] that you can negotiate things like the stipend, as it is s
 
 // %\includepdf[pages=1]{files/gra_offer.pdf}
 
-=== Negotiating PhD Offer (e.g., Having Multiple Offers)? <sec:negotiate>
+=== Negotiating a PhD Offer (e.g., Having Multiple Offers) <sec:negotiate>
 // \sectioninfo{You will not be able to negotiate stipend, but you can ask for specific start date, TA assignment, and conference travel budget.}
 
 In CS, negotiating a GTA stipend is unlikely, as it is determined by the university (@sec:ta). For RA (@sec:ra), advisors have more leeway as it is funded by their grants. However, they will likely not negotiate RA stipend as they have to be fair to other students and also have to follow departmental standards. Note that the university typically automatically increases these stipends each year by a small amount.
@@ -1563,13 +1639,13 @@ For a specific start date or GTA assignment (e.g., TA'ing a particular course), 
 //\sectioninfo{Ask your prof. if they can buy computer equipment and such for your research.}
 
 
-Students understandably get excited about their upcoming PhD journey and want to buy new computer equipment and electronics to prepare. However, you should first check with your professor. They might have funding to buy you computers and other equipment (e.g., software, books, keyboards, headphones, tablets, etc). Many CS programs also provide budget or computer equipment—such as a laptop—to incoming PhD students.
+You might understandably get excited about your upcoming PhD journey and want to buy new computer equipment and electronics to prepare. However, you should first check with your professor. They might have funding to buy you computers and other equipment (e.g., software, books, keyboards, headphones, tablets, etc). Many CS programs also provide budget or computer equipment—such as a laptop—to incoming PhD students.
 
 However, do not assume that your prof. will automatically provide you a new laptop and other equipment. Check with them first. Some professors have grants or discretionary funds to do this, but it's not a guarantee. Some prefer that you have been with them for a while before they buy some powerful hardware.
 
 Finally, keep in mind that these computers and equipment would be university property, which might be monitored and have certain restrictions, e.g., do not install illegal software on them (@sec:illegal-software). You will likely need to return them when you graduate.
 
-=== Making the Most of Visit Days and Comparing Offers <sec:visit-days>
+=== Comparing Offers and Making the Most of Visit Days <sec:visit-days>
 
 //#draftbanner(note: "Maybe add the GMU VOH link/photo again here, or cross-ref it. Could also add a small comparison-table figure showing how I'd weigh advisor vs money vs location.")
 
@@ -1587,10 +1663,23 @@ Even if you can't come in person, you should attend virtually and meet with indi
 - Is funding stable (@chap:funding), or do you worry about it year to year?
 - How long do students take to graduate (@sec:time), and where do they end up?
 - Has anyone left the group, and do you know why?
+- What is your stance on using AI tools and agents?
 ]
 
+#note-block[Some faculty publish their expectations or lab policies online, e.g., through an advising guideline or lab manual. For example, here is #link("https://roars.dev/phd-cs-us/advising.pdf")[mine].]
+
+
+
+
+// TODO(AI): Add an AI-era question to ask current students / advisors at visit days:
+// - How does the lab approach AI tools and agents, and does the advisor fund API
+//   subscriptions / compute / coding-agent tools (just like asking about laptops
+//   in @sec:buying-equipment)?
+// - Is the group working on durable research problems, or mostly chasing trendy
+//   LLM wrappers that will be obsolete next year?
+
 #paragraph[What to weigh][There is no universal formula, but for a PhD the rough priority order is usually:
-+ *Advisor fit* (@chap:choosing-advisor)---by far the most important. A great advisor at a "lower-ranked" school often beats a hands-off advisor at a famous one (@sec:selecting-ranking-schools).
++ *Advisor fit* (@chap:choosing-advisor)---by far the most important. A great fit advisor at a "lower-ranked" school often beats a bad or unavailable advisor at a top-10 school @sec:selecting-ranking-schools
 + *Research match*---are there at least two faculty you would be excited to work with? (Advisors leave, run out of funding, or turn out not to fit; a backup matters.)
 + *Funding stability and stipend* relative to local cost of living (@sec:ra-cost, @chap:practical-finances).
 + *Placement*---where do graduates from this group actually go?
@@ -1610,17 +1699,17 @@ Rejection is a common part of the PhD application process. In fact, rejection is
 
 === Try Again! <sec:try-again>
 
-If you do not get admitted to any schools or don't want to go to the ones that admit you, try again next year! Grad admission can involve randomness and noise. In the meantime, you can work on improving your profile, e.g., get more research experiences, publish more papers, improve your connections for stronger LORs, etc. See rejection reasons (@sec:why-rejected) and additional advice to improve your chance (@sec:stand-out).
+If you do not get admitted to any schools or don't want to go to the ones that admit you, try again next year! Grad admission, like any review process, can involve randomness and noise. In the meantime, you can work on improving your profile, e.g., get more research experiences, publish more papers, improve your connections for stronger LORs, etc. See rejection reasons (@sec:why-rejected) and additional advice to improve your chance (@sec:stand-out).
 
-#example-box[*My experience*][
-  I got rejected from 12/13 CS PhD programs in 2007. While I believe I have strong research profile with multiple publications, I did not know much about the admission process and made many mistakes. But in any case, I did get into one school: the University of New Mexico (UNM). I decided to just take UNM instead of waiting for another year. I felt that was the best decision at that time (and in retrospect, it made me who I am today).
+#example[*My experience*][
+  I got rejected from 12/13 CS PhD programs in 2007. While I believe I have strong research profile with multiple publications when I applied, I did not know much about the admission process and made many mistakes. But I did get into one school: the University of New Mexico (UNM). I decided to just take UNM instead of waiting for another year. I felt that was the best decision at that time (and in retrospect, it made me who I am today).
   
   If you didn't get into your top choices but into some other schools, you can do what I did and just take it---and do really well there. You can also try again next year or go to a different school.
 ]
 
 You can consider applying to MS programs, which are typically easier to get in; but you likely need to pay (@sec:ms-admission). A university that rejected you for PhD might accept you for MS. If you get into an MS program at a school of your choice, you can contact professors to work with them. If you do well, you can ask the professor to support you to convert to PhD. You will likely need to apply again, but you will have a much better chance because you have the direct support of a professor there.
 
-#strong[Should I ask for feedback?]
+#strong[Should you ask for feedback?]
 No, don't bother. You will likely not get any useful feedback. We are not willing (sometimes not allowed) to reveal your evaluation results or give you feedback on how to improve your profile. So just move on. If you really want advice, ask your professors, collaborators, ref writers, or those who have previously applied.
 
 
@@ -1712,7 +1801,7 @@ You're missing out on some serious CS PhD programs: UCSD, UW, UMD, Michigan, Pur
 Note that what I said above might not apply to BS or even MS degrees, which often do not involve research and thus are more about the school name and your grades. For PhD, it is all about the research.
 ]
 
-=== Standing Out: Increasing your admission chance <sec:stand-out>
+=== Standing Out: Increasing Your Admission Chance <sec:stand-out>
 // \subsectioninfo{You can improve your profile by being unique and standing out.}
 
 #figure(
@@ -1724,7 +1813,7 @@ Given the high number of quality applicants and a limited number of spots, in ad
 
 There are other things you might not think are important but can make you stand out. For example, if you have a strong background in a non-CS field that can be integrated with CS, e.g., you have a degree or background in _dance_ or _music_ and want to integrate them with CS, do talk about it. If you have reported numerous bugs in Knuth's The Art of Computer Programming and received several reward checks from Knuth himself, mention them---this shows exceptional attention to detail and a good understanding of algorithms.
 
-#example-box[
+#example[
   In #link("https://matt.might.net/articles/how-to-apply-and-get-in-to-graduate-school-in-science-mathematics-engineering-or-computer-science/")[his post], Matt Might was initially unsure about an application. However, upon learning that the applicant had led a *100km hike in the Himalayas*, he decided to accept the applicant. This is a good example of _standing out_, and I would also advocate for such student as this shows they have the persistence and determination required for research.
 ]
 
@@ -1746,7 +1835,7 @@ If you have a publication or two, even better. The writing doesn't have to be in
 
 
 
-#tip-block[In the era of AI and LLMs, younger applicants is not always better as many of them just throw things into Claud and don't understand the underlying systems. Prof. are well aware of that and have the fatigue of dealing with such students. So, ironically, modern technological advances have made older applicants more competitive than before: we need people who can understand the underlying systems and can grind through hard problems instead of just burning token credits on LLMs.
+#tip-block[In the era of AI and LLMs, younger applicants are not always better as many of them just throw things into Claude and don't understand the underlying systems. Profs. are well aware of that and have the fatigue of dealing with such students. So, ironically, modern technological advances have made older applicants more competitive than before: we need people who can understand the underlying systems and can grind through hard problems instead of just burning token credits on LLMs.
 ]
 
 #paragraph[Challenges to address][The two real challenges are (1) *letters of recommendation* (@chap:LOR)---you may no longer be in touch with professors---and (2) *demonstrating research interest*, since industry work is not the same as research.
@@ -1833,7 +1922,7 @@ A few notes about stipends:
 ]
 
 
-=== Teaching Assistant (TA) <sec:ta>
+=== Teaching Assistant (GTA) <sec:ta>
 
 TA is common at the beginning of a PhD, when you have not yet found an advisor who can support you as  a GRA. It is also common to alternate between TA and RA, for example when your professor does not have enough funding or when you want to gain teaching experience.
 
@@ -1842,7 +1931,7 @@ As a GTA, you are paid through the school or department to help with teaching. Y
 During a semester, a GTA might work with several courses and professors, not necessarily their advisor. GTA funding is *not* typically available during the summer (@sec:summer-funding), when there are fewer courses.
 ]
 
-*How to get GTA?* Unless you have other funding such as GRA or fellowships, GTA is typically the default funding source for CS PhD programs. In your application, simply indicate that you need financial assistance. Typically, adcom will either admit you with GTA support or reject you. We do not admit students without supporting them (@sec:ievaluate).
+*How do you get a GTA?* Unless you have other funding such as GRA or fellowships, GTA is typically the default funding source for CS PhD programs. In your application, simply indicate that you need financial assistance. Typically, adcom will either admit you with GTA support or reject you. We do not admit students without supporting them (@sec:ievaluate).
 
 GTA assignments are decided by the department, so you usually do not need to worry about them. However, if you have a strong preference for a specific course or professor, you can mention that after being offered a GTA. This can let you work with a professor you like or in an area that interests you. In many cases, professors can request specific GTAs for their courses, for example students who have previously taken the course and done well.
 
@@ -1863,7 +1952,7 @@ GRA support is provided by a professor through their funding so that you can wor
 As a GRA, you generally do not need to teach, so you can focus on research. Depending on the professor, GRA support may also be available during the summer. See @sec:ra-cost for more details on GRA budgeting.
 ]
 
-*How to get GRA?* When a professor recruits you, they might offer you a GRA immediately, so you start the program with GRA support. However, a more common scenario is that you first get admitted with GTA support, then after a year or two you find an advisor who can support you as a GRA.
+*How do you get a GRA?* When a professor recruits you, they might offer you a GRA immediately, so you start the program with GRA support. However, a more common scenario is that you first get admitted with GTA support, then after a year or two you find an advisor who can support you as a GRA.
 
 It is important to note that GRA support is *never guaranteed* because it depends on the professor's funding situation. So you should also pay attention to GTA availability, since GTA is a good backup plan and usually comes with benefits similar to GRA. In other words, you should check whether GTA support is readily available for PhD students in the program.
 
@@ -1883,7 +1972,7 @@ Typically, each grant can support one or at most two students per year, and each
 Fellowships are typically competitive and generous, giving pretty much all benefits tuition/insurance that a GTA/GRA has.  They might even give higher stipends (including summer) and open doors for job opportunities such as internships.
 ]
 
-#paragraph[How to get Fellowship?][Many schools provide fellowships to attract students. You likely will not need to do anything and adcom will recommend such fellowships to strong students. Some schools automatically offer a fellowship to all accepted students, while others only award it to a limited number of admitted students, such as the top percentile.]
+#paragraph[How do you get a fellowship?][Many schools provide fellowships to attract students. You likely will not need to do anything and adcom will recommend such fellowships to strong students. Some schools automatically offer a fellowship to all accepted students, while others only award it to a limited number of admitted students, such as the top percentile.]
 
 If you're aiming for external fellowships (@chap:fellowships)---whether from the U.S. government like #gls("GRFP", display: "NSF GRFP") or #gls("NDSEG", display: "DOD NDSEG") or from major tech companies like Google, Microsoft, and Facebook---you'll need to apply on your own.
 Such major fellowships typically require a clear and good research plan (the GRFP also requires broader impacts discussion). So it might be a good idea to wait until your second year to have research experience and even publication before applying. Remember, you're competing with the top PhD students at top universities worldwide.
@@ -1910,7 +1999,7 @@ If your funding source is GTA (@sec:ta), you typically do not get paid over the 
 For GRA (@sec:ra), your summer funding depends on your prof. and their funding.
 When writing grant proposals, profs. typically include summer funding for their students (@sec:ra-cost). However, funding is never guaranteed, e.g., the prof might not get the grant.
 
-#example-box[
+#example[
 For my students, I have been fortunate to have funding to support them over the summer. Over the 3-summer months, I typically pay them 1/3 of their 9-month stipend. I prioritize summer funding for my students because GMU has good GTA resources so they don't have to worry about funding during the AY.
 ]
 
@@ -1918,7 +2007,7 @@ Finally, for fellowships (@sec:fellowships) you might get paid over the summer d
 
 === Low Stipend? <sec:low-stipend>
 
-Students might think their stipend is too low and not enough to live on.  For example, if you look at the stipend at GMU, which is around \$40K (including summer), and then compare it to the #link("https://www.epi.org/resources/budget/")[living cost] of Fairfax, VA, which says you need \$75K _annually_ to live in a 1-bed apartment, then you might be in a panic.
+You might think your stipend is too low and not enough to live on.  For example, if you look at the stipend at GMU, which is around \$40K (including summer), and then compare it to the #link("https://www.epi.org/resources/budget/")[living cost] of Fairfax, VA, which says you need \$75K _annually_ to live in a 1-bed apartment, then you might be in a panic.
 
 Whether a stipend is enough depends on local housing costs and your circumstances. You might not be able to live in a one-bedroom apartment by yourself, but sharing an apartment or house with other students can substantially reduce your expenses. You might not be able to buy a new car, but you could get a reliable used one or use public transportation where it is available. In short, a stipend that looks low relative to a general-purpose living-cost estimate may be workable with different housing and transportation choices.
 
@@ -1933,7 +2022,7 @@ For a full breakdown of how much a graduate student costs, see @sec:ra-cost.
 === How Much Do YOU Cost? <sec:ra-cost>
 // \subsectioninfo{Your entire PhD program costs about \$400K in total, but you \emph{do not} pay for it.}
 
-PhD students might wonder why their #gls("stipend") is low compared to the large grants their advisors get. They also wonder why their offer letters sometimes show that their benefits are higher than what they receive as stipend (e.g., your financial assistance says you get a package of \$60K, but your stipend is only \$30K).  The reason is that the cost of supporting a PhD student is much higher than just their stipend.  In fact, the total cost of supporting a PhD student can be around \$70K per year, which includes not only the stipend but also tuition, health insurance, and other expenses. Over the course of a 5-6 year PhD program, this can add up to around \$400K.
+You might wonder why your #gls("stipend") is low compared to the large grants advisors get, or why your offer letter shows benefits higher than what you receive as stipend (e.g., your financial assistance says you get a package of \$60K, but your stipend is only \$30K).  The reason is that the cost of supporting a PhD student is much higher than just their stipend.  In fact, the total cost of supporting a PhD student can be around \$70K per year, which includes not only the stipend but also tuition, health insurance, and other expenses. Over the course of a 5-6 year PhD program, this can add up to around \$400K.
 
 // #draftbanner(note: "This image (files/c6.png) is the SAME LOR comic used at the start of @chap:LOR (fig:lor-comic), and it looks misplaced here in the cost section---it has nothing to do with PhD cost. May be I mean a different cartoon?")
 
@@ -1992,7 +2081,7 @@ Choosing a school and an advisor (@chap:choosing-advisor) is among the most cons
 
 // We will first discuss universities in the US that offer PhD in CS. Then we will talk about how to select them.
 
-=== Schools offering PhD in CS <sec:schools-offering-phd>
+=== Schools Offering PhD in CS <sec:schools-offering-phd>
 
 Most US universities have CS programs, but many _do not_ have a _CS PhD_ program. These universities might offer just Bachelor's degrees (e.g., BS) with no graduate studies (no MS or PhD), or only MS programs (but no PhD). For example, Penn State University Park has a PhD in CS, but Penn State Harrisburg offers only BS and MS in CS, and Penn State York offers only BS in CS. Conversely, multiple University of Texas locations—Austin, Dallas, and Arlington—all have PhDs in CS.
 
@@ -2029,7 +2118,7 @@ You should also consider other factors that matter to you. You might prefer scho
 
 If you get admission to several places, you should consider attending Open Houses (@chap:accepted) and contact profs. that you're interested in at those places and talk to them. They would be more willing to chat with you now that you have been admitted. Ask questions about #link("https://roars.dev/phd-cs-us/advising.pdf")[their advising style], how they manage their lab, and their expectations. You can even ask to contact their students.
 
-#example-box[*Xiaokuan*:
+#example[*Xiaokuan*:
   Chinese students often only look at US News rankings when selecting their PhD universities (I did that, too, when I was applying for PhD positions).
   Now that I am a professor, I find it to be the least promising way.
   
@@ -2049,7 +2138,7 @@ If you get admission to several places, you should consider attending Open House
 ]
 
 
-=== Large/Well-known vs. Small/Unknown Programs
+=== Large/Well-Known vs. Small/Unknown Programs
 
 The "feel-good" advice is to go where it fits you and a good advisor is the most important. But, how do you know what would or would not fit you if you have never been there? Also, how do you know if a prof. is good and compatible with you or not if you have never worked with them? So while this advice sounds good, it is vague and not actionable because you do not have enough information to decide.
 
@@ -2082,7 +2171,7 @@ That said, an advantage of being at a small program is that you can easily stand
 // % The general advice is to prioritize a strong faculty member over a high-ranked school because your success in research depends more on your advisor than the school's name. Still, a good school can provide better resources, networking opportunities, and a more competitive environment---and there's always that "household name" that makes you feel good. So ranking does matter!
 
 
-=== PhD in other Related Fields: CE, IST, Cybersecurity <sec:related-fields>
+=== PhD in Other Related Fields: CE, IST, Cybersecurity <sec:related-fields>
 
 You *do not* need to do a PhD in CS to do research in CS. For example, in addition to a traditional CS department, GMU has IST and Cybersecurity departments, both of which have faculty with PhD in CS and work on CS topics (e.g., AI, Security, Robotics). So you still can do CS research and publish in CS-focused venues even if you're not in a traditional CS program. It is common to see faculty with PhD in CS in a non-CS department as well as faculty with non-CS PhD in a CS department.
 
@@ -2244,7 +2333,7 @@ Fortunately, while some non-US programs require finding an advisor and research 
 #note-block[Prospective PhD students often refer to potential advisors as #glspl("PI"), which commonly means a lead investigator in a research project or grant. I rarely see it used in the context of CS PhD advising, and was a bit surprised when I first heard of it used that way.
 ]
 
-=== Finding an advisor <sec:finding-advisor>
+=== Finding an Advisor <sec:finding-advisor>
 
 Assuming you're not familiar with any particular profs., then _first_ search for those that share similar research interests. For example, in CSRankings and CSPick, if you want to work with PL, you can search for those published in PL conferences. If you want to work with SE _and_ AI, you can search for faculty who work in both SE and AI, or in #link("https://cspicks.roars.dev")[CSPicks] directly compare the two areas (e.g., "SE vs AI") to see who publishes in both.
 
@@ -2267,13 +2356,19 @@ You can also ask to do an independent study or research with a prof. This can be
 
 Ultimately, choose a prof. that fits you by communicating with them, taking their courses, meeting and asking them questions, and talking to their current students. It will take time and effort, but since you will be working with this person for 5+ years, it is important to try to find the right one.
 
-#example-box[*Thanh*:
+#example[*Thanh*:
   In my opinion, having a well-suited advisor is crucial for a successful PhD and research career. One effective approach to finding a suitable professor is by working with a professor during your undergraduate studies. An exemplary instance is VinAI's residency program, where residents collaborate with professors from the US for two years before applying to PhD programs. Many VinAI residents have achieved remarkable results and gained admission to prestigious US universities. Unfortunately, VinAI's resident program is limited to AI research.
 
   In other fields, e.g. Software Engineering, Vietnamese students face challenges in reaching US professors. Do you have any tips for Vietnamese students who want to connect with US professors and work as research assistants?
 
   *Vu:* @sec:contact shows how to contact a professor for research opportunities. Many will say no (or do not reply) as they do not have the bandwidth to take on random students, but some may say yes if they see a potential fit.
 ]
+
+// TODO(AI): Add a short note on evaluating potential advisors in the AI era:
+// - Look at whether an advisor's research agenda has durable intellectual depth
+//   vs. just slapping LLMs onto benchmarks, and whether they have compute/funding
+//   (or clear vision for research that doesn't require huge GPU budgets to compete
+//   with industry labs).
 
 // % \subsection*{Additional Resources}
 // % \begin{itemize}
@@ -2328,9 +2423,9 @@ These faculty members are typically not involved in research or PhD advising. _E
 
 _Adjunct faculty_ are typically part-time instructors who have a full-time job outside academia#footnote[Fun fact: Mike Pence, who was the former Vice President of the United States, is an adjunct faculty member at George Mason.]. They are usually affiliated with the university only for their period of teaching contract (e.g., one semester) and thus do not have the institutional role to advise PhD students.
 
-Because of their limited roles, adjunct and emeritus faculty do not serve as PhD advisors. So, do not contact them to ask about research openings.
+Because of their limited roles, adjunct and emeritus faculty do not serve as PhD advisors. So, _do not_ contact them to ask about research openings. Also, _do not_ mention that you want to be advised by them in your SOP as it shows that you didn't research the faculty.
 
-#example-box[
+#example[
 This #link("https://www.reddit.com/r/gradadmissions/comments/1iyt2k8/_/")[Reddit thread] shares an example of a student being rejected after listing emeritus professors in their SOP. This is a common mistake, especially for international students who are not familiar with the US system.
 ]
 
@@ -2364,7 +2459,7 @@ In addition to these ranks, some faculty hold special titles such as
 
 Professors with these titles are often tenure-line faculty, and therefore can advise PhD students. However, they may not be as available, especially if they are in high demand or have administrative responsibilities. For example, many department chairs are endowed chairs or distinguished professors, and they might not be too active in research or advising students.
 
-=== Tenured or tenure-track faculty? <sec:tenure-vs-tenure-track>
+=== Tenured or Tenure-Track Faculty? <sec:tenure-vs-tenure-track>
 
 #figure(
   image("files/c8.png", width: 55%),
@@ -2377,7 +2472,10 @@ Either can be a good advisor, but they have different strengths and weaknesses. 
 
 #caution-block[Faculty do not recruit students out of pure generosity. 
 Yes, we want to mentor and are happy to see students succeed, but we also have incentives.
-We need students to help turn grants and ideas into papers, software, and trained researchers. A junior professor may invest enormous time in you because your success is tied to their tenure case. A senior professor may offer a powerful network but have less time because they already manage a large lab, company, or administrative role. These incentives are not automatically good or bad, but they are important to understand when choosing an advisor.]
+We need students to help turn our grants and ideas into papers, software, and trained researchers. 
+A junior professor may invest enormous time in you because your success is tied to their tenure case. 
+A senior faculty may offer a powerful network but have less time because they already manage a large lab, company, or administrative role. 
+These incentives are not automatically good or bad, but they are important to understand when choosing an advisor.]
 
 *Tenure-track faculty*—like assistant professors—are typically young and active in research (they have to be, to get tenure). Thus, they will devote more time to work with you and push you to do research and publish. However, you might not become too independent because they may be too hands-on with you. For example, you might not learn how to fully form research ideas, design experiments, and write papers on your own. Also, they may not have as much experience in managing students or may not yet have substantial funding.
 
@@ -2395,18 +2493,18 @@ Chinese students with Chinese faculty, Indian students with Indian faculty
 
 However, this should not be the main reason for choosing a faculty (@chap:choosing-advisor), and you should expand your search to include faculty from other countries. Research and higher education in general encourage exploration, e.g., students often go to different grad schools than their undergrad schools, and switching fields (and even advisors) is more common than you might think. It also won't be fun to be in a lab with students with similar background all speaking the same language all the time; you will not learn as much from each other.
 
-#example-box[
+#example[
   My #link("https://roars.dev")[Roar] lab has many Vietnamese, but I also have many non-Vietnamese students, e.g., from China, Romania, Rwanda, Pakistan, and most of my undergrads are domestic US students (@chap:domestic-students). It is more fun this way—they get to learn from each other and share different perspectives and cultures
   (it also amazes me how knowledgeable and enthusiastic students are about food!).
 ]
 
 Some students might hesitate to apply to a lab where they see the faculty has many students from their country already, i.e., thinking that it's a red flag. They might think they won't fit in or the prof. is biased toward students from their country.
 
-However, the main reason a prof. has many students from a particular country can simply be because students from that country apply more to that prof. Vietnamese students tend to apply to Vietnamese profs. more, Chinese students tend to apply to Chinese profs. more, etc. Most profs., in my experience, _do not_ have preference for students from any specific country and simply take students who are a good fit for their research group.
+However, the main reason a prof. has many students from a particular country can be simply because students from that country apply more to that prof. Vietnamese students tend to apply to Vietnamese profs. more, Chinese students tend to apply to Chinese profs. more, etc. Most profs., in my experience, _do not_ have preference for students from any specific country and simply take students who are a good fit for their research group.
 
 Thus, don't worry about this too much and just apply to the profs. you think are a good fit for you (@sec:finding-advisor). In fact, this might be an _advantage_ because profs. who have many students from their own country might want to diversify their group and take students with different backgrounds.
 
-=== Should I Contact a Prof. Before Applying? How to Get a Positive Reply? <sec:contact>
+=== Should You Contact a Prof. Before Applying? How to Get a Positive Reply <sec:contact>
 
 //Faculty members _cannot directly admit_ a student: so do not email and ask if you have a chance. However, faculty can _advocate_ for a student with adcom and therefore increase their admission chance: so contact and introduce yourself.
 
@@ -2444,7 +2542,7 @@ Below is a good example:
 
 Many profs. explicitly state on their website how prospective students should (or should not) contact them, e.g., using specific email subjects and additional information (e.g., read specific papers, try some programming tasks). If they don't state anything, you can still customize your email by showing that you have read their papers know their work. This is a good way to show that you are genuinely interested in their work and not just sending a generic email.
 
-#example-box[
+#example[
   On my lab #link("https://roars.dev")[website], I have a section on _Prospective Students_ that lists how to contact me and what information to include or exclude in the email. I also have an #link("https://roars.dev/phd-cs-us/advising.pdf")[advising guide] to help students understand more about my advising style and lab culture.
 
   For example, recently, I ask that they contribute a bit to one of my projects, e.g., create a pull request to fix a bug or add a feature. This shows that they have done their homework and are genuinely interested in my work. This effectively filters out those who are not serious or not interested. I do this for both graduate and undergraduate students.
@@ -2525,13 +2623,13 @@ However, this is _not_ why we "ghost" you and provide no response. One main reas
 
 But there's a good chance that we would respond to well-written emails (@sec:contact) that show the student has done their homework and is genuinely interested in our work. So (cold) emails are worth trying, but don't take it personally if you don't get a reply.
 
-#example-box[
+#example[
   I skim through _every email_ sent by students for admission and research opportunities (many of which are from undergrads and high school students). So that means I do read your emails, and they rarely go to my spam or trash folder. However, I rarely reply to them because most of them are generic and do not show any interest in my work (@sec:kiss-of-death-emails).
 ]
 
 ==== Making Contacts in the Age of AI <sec:ai-emails>
 
-Nowadays, many students leverage AI/LLMs to help write emails to professors. For example, one can tell an agents to quickly browse and read a prof.'s papers and website, and then write a personalized email based on that information. 
+Nowadays, many students leverage AI/LLMs to help write emails to professors. For example, one can tell an agent to quickly browse and read a prof.'s papers and website, and then write a personalized email based on that information. 
 
 Thus, on one hand, AI can help you research and write better emails. On the other hand, because of AI, writing a "good" email is _no longer enough to stand out_ because many students can do the same (and also profs. do not know whether you actually read their papers and website or just used AI to write the email). So you need to find ways to stand out (@sec:stand-out) and show that you are genuinely interested in their work.
 
@@ -2892,6 +2990,12 @@ While both MS and PhD programs are graduate degrees, they are _very different_ i
 
 - *Funding:* MS is typically #emph[not funded], while PhD is (@chap:funding). See @sec:ms-funding for more details on MS funding.
 
+// TODO(AI): Add a brief ROI reality check tying back to @sec:harder-now:
+// - Because an MS is usually self-funded and geared toward industry, think harder
+//   about ROI in an AI-tightened entry-level SWE job market---paying tuition for
+//   pure coursework without building real systems depth, strong projects, or
+//   research experience is a much tougher bet than it was 5 years ago.
+
 == MS Admission <sec:ms-admission>
 
 In most cases MS CS programs are much less competitive than PhD programs, i.e., you're likely to get in if you can afford it. Many think of MS programs as a _cash cow_ because students are often not funded and have to pay tuition. 
@@ -2927,7 +3031,7 @@ You will submit similar materials as in a PhD application, e.g., transcripts, #g
 As with PhD, English proficiency tests (TOEFL/IELTS) are required for international students (but just passing the minimum requirement is often enough @sec:english-tests). Note that just as with PhD, English tests are waived if you did your undergrad at a US university.
 
 
-== Funding (Why MS Students Are Typically Not Funded?) <sec:ms-funding>
+== Funding (Why MS Students Are Typically Not Funded) <sec:ms-funding>
 
 Unlike PhD programs, which often have funding (@chap:funding), MS students are typically _not_ funded. This is because MS students do not focus on research and thus are not funded through RA and PhD students have priority for TA positions. 
 
@@ -2980,7 +3084,7 @@ Many universities have programs to encourage undergraduate research. For example
 
 You can also take honor thesis or independent study courses with a professor.  This is a good way to get research experience and also get a LOR from the professor.  You can also ask your academic advisor or other faculty members for suggestions.  Finally, you can also ask your peers who are already doing research.  Use the method described in @sec:contact to contact professors
 
-#example-box[
+#example[
     I enjoy working with undergrads and actively recruit them to my #link("https://roars.dev")[research group].
     I get undergraduates through my classes, e.g., asking students who did well in my class if they are interested in research.
     Occasionally I was introduced to students by other students or faculty (though I did not have much success with this method).
@@ -2998,6 +3102,16 @@ In CS and many other fields, research labs often put their projects on GitHub to
 
 Take advantage of these opportunities! 
 By contributing code, fixing bugs, implementing new features, or providing documentation, students can gain practical research experience and interact with experienced developers and researchers in the field. Not only you gain research experience, but you might be able to get a LOR from the project maintainer, and you should write about this experience in your SOP (@chap:sop).
+
+// TODO(AI): Add AI-era advice for open source & independent research prep:
+// - Warning: Maintainers (including CS research labs!) are flooded with spammy
+//   AI-generated PRs. Don't dump 500 lines of agent code you didn't read---that
+//   annoys maintainers and backfires. Only submit PRs you genuinely understand,
+//   tested carefully, and can explain.
+// - Opportunity: Even at a small school without big labs, AI agents now let you
+//   reproduce paper artifacts, inspect lab codebases, or build useful interactive
+//   demos/tools in days (like Azan's app above) to stand out---as long as you
+//   bring real taste and verify everything.
 
 == Virtual Research Opportunities 
 This is less common but several places offer virtual internships and research programs aimed at providing hands-on research experience. These programs often involve working remotely under the guidance of experienced mentors and collaborating with a team of fellow researchers. For instance, #link("https://docs.google.com/forms/d/1btIwt4HwjyKMOUk-EMy3rbkfWzFxv2lNrMm_zkd0pA4/viewform?edit_requested=true")[UIUC+ Summer Undergraduate Research in Software Engineering] offers an unpaid remote internship for software engineering students all over the world to collaborate with mentors from University of Illinois at Urbana Champaign.
@@ -3176,7 +3290,7 @@ Reviewers mainly get to know you and evaluate your application by reading your r
 
 *Non-expert* NDSEG reviewers hold advanced degrees in STEM fields. However, NDSEG reviewers are more general and might not be in your specific field. For example, in GRFP I mostly review applications in PL, while in NDSEG it seems that I review applications in all fields of CS and even non-CS. Thus, you should make your research plan *more accessible to a general audience*.
 
-#example-box[
+#example[
 I find it a bit difficult to evaluate NDSEG applications because I do not have the full picture.  For example, a student mentioned that they have published in the topic they proposed but redacted all information about the publication, so I have no idea where they published, what the paper is about, etc.  
 It is also difficult to evaluate the academic background of the student, e.g., some student just started grad school and so their transcript is essentially blank. It is also annoying to see CVs with so many blanked out and redacted information (they might as well should just submit a blank CV).
 
@@ -3208,10 +3322,19 @@ These are some common pitfalls I see in NDSEG applications and tips to avoid the
 
 - *Do not BS*. I said this before (@sec:grfp-pitfalls) and I say it again here. Many times students have some achievements (e.g., publications) and thought they know a lot and start BSing. This will greatly _annoy_ reviewers, especially experts in the field. (Un)Surprisingly I find this being more common with students from _top schools_ with strong LORs and good research experience.
 
+// TODO(AI): Tie AI/LLMs into the "Do not BS" and fellowship evaluation advice:
+// - AI-generated research plans are now a major source of polished-sounding BS:
+//   vague buzzwords ("we will leverage LLMs to revolutionize X"), unmotivated
+//   LLM-wrapper ideas, and hallucinated/misquoted citations---expert panelists
+//   spot and shred these immediately.
+// - Also note confidentiality: agencies like NSF explicitly prohibit reviewers
+//   from uploading proposals to AI tools (and applicants should verify every
+//   citation and claim they submit).
+
 
 == My Experience as a Reviewer
 
-#example-box[
+#example[
 I enjoy reviewing the GRFP applications more than NDSEG, which redacts most applicant information as mentioned above. I can review GRFP applications more carefully because NDSEG doesn't provide much info to work with.
 
 I also find GRFP applicants have stronger _research plans_. GRFP applicants often already have good research experience, with many having top-tier publications. They also tend to come from well-known institutions with "fancy" LORs. In contrast, NDSEG applicants come from a broader range of schools and backgrounds. Interestingly, I find the _personal statements_ in NDSEG applications more appealing, largely due to their personal stories and varied experiences.
@@ -3394,6 +3517,10 @@ You might be using MS Word, but you should strongly consider writing your statem
 Most CS faculty are used to seeing formatting that LaTeX produces, and some might find Word's default left-aligned, uneven layout distracting.
 While reviewers will not penalize you for using Word, subtle irritations can affect how they read your writing (after reading dozens of applications, these small things add up). Given that LaTeX is free and easy to use (e.g., see #link("https://www.overleaf.com")[Overleaf]), it is worth the effort to learn. 
 
+// TODO(AI): Quick tip: LLMs/agents now eliminate almost all of the LaTeX/Typst
+// syntax friction (tables, templates, fixing compile errors, converting from
+// Word), so there is even less excuse for submitting messy Word-formatted SOPs/CVs.
+
 Below is a very basic example of a LaTeX document with 11pt font and 1-inch margins. You can start with this and modify it.
 
 ```tex
@@ -3432,6 +3559,18 @@ It is important to note that in most cases _after_ receiving the report from you
 This means begging your professor will not help because they simply are no longer involved in the case and cannot do anything.
 This is because OAI is an independent office, separate from your professor and department, that handles all academic integrity cases at the university and has its own procedures and policies. If you are found responsible, you can appeal to OAI, but not to your professor or department. #highlight[In short, whatever you do, don't cheat---it can ruin your career and is not worth it!]
 
+// TODO(AI): Add a dedicated paragraph/subsection on AI & academic/research integrity
+// (see ethics section in ai-in-research.typ; link to ai-in-research.pdf once live):
+// - Coursework: using AI/LLMs when a syllabus forbids it is treated as cheating
+//   and gets reported to OAI just like copying.
+// - Accountability & hallucination: "the AI did it" is NOT a defense for a
+//   fabricated citation, plagiarized paragraph, or bogus experiment result. You
+//   are the author and responsible for every claim, number, and reference.
+// - Confidentiality: NEVER upload papers/proposals you are peer-reviewing,
+//   unpublished lab ideas, student records, or IRB/NDA data into public chatbots
+//   (explicitly prohibited by NSF, NIH, and most CS conferences).
+// - Disclosure: check and follow venue, advisor, and course AI disclosure policies.
+
 == Illegal Software <sec:illegal-software>
 
  Using illegal/cracked software is very common in many countries (and even in the US). However, #highlight[do not install or use them on university computers], even those given to you by your advisor.  It is unlikely that the university will track you down, but it is the _software company_ that will.  They have very sophisticated tools to detect illegal software and can sue your university/department.  Imagine your department or advisor being sued for a large sum of money, and it is _you_ who caused it.  If you need to purchase software,  ask your advisor or the department (@sec:buying-equipment).
@@ -3452,7 +3591,7 @@ With lab mates and colleagues, you will often work and go to lunch together, con
 With your professors, you can call them by their first name (@sec:address), disagree with them and argue (and gain respect doing so), seek their help (even on personal matters), come to their houses for parties or gathering (e.g., my lab always come to my house for #link("https://photos.app.goo.gl/LFtbqQUuznq9eiL7A")[Thanksgiving]), and give them small thoughtful gifts that they proudly put on their desks (@sec:gifts).  
 Many people maintain lifelong relationships with their professors and colleagues, staying in touch through cards, emails, and visits, even after they no longer work together.
 
-#example-box[
+#example[
   I maintain a close relationship with my former professors and mentors. When there is a new event in my life (or theirs), I often email them or call them, e.g., when I get married, have a new baby, new job, etc. I think this does not bother them a bit; they are genuinely interested in knowing and helping solve these "dramas" in my life.
 
   I have also collaborated with them after I graduated e.g., I recently got an NSF grant with Deepak, who was my PhD advisor.
@@ -3461,7 +3600,7 @@ Many people maintain lifelong relationships with their professors and colleagues
   In short, while I am a bit closer to my former advisors and mentors than most people (e.g., I still keep in touch with my middle school teacher), it is always a good idea to maintain a good relationship with people who have helped or worked well with you. A simple, short email or text once in a while (e.g., a _"Hi X, I heard you just got promoted ... Congrats!"_) would suffice. They will appreciate it, and you never know when you might need their help.
 ]
 
-== How to Call or Address a Professor? <sec:address>
+== How to Call or Address a Professor <sec:address>
 
 // \sectioninfo{What should you call your profs.? Many possibilities (e.g., Prof., Dr., and even their firstnames), but not Mr., Mrs., or their firstname in the first email.}
 
@@ -3477,7 +3616,7 @@ _Do not use Mr., Mrs., Ms, or Miss_. This rarely happens, but I have seen  new s
 Moreover, _do not call the prof. by their first name when you first meet them or email them for the first time_. As you become more familiar with your prof and depending on their preferences, you may transition to addressing them by their first name.
 For example, I prefer that my students and colleagues call me Vu. Some students call me _Dr. Vu_, which I find a bit amusing but am totally fine with it. And, of course, don't call the prof. "dude" or #link("https://www.reddit.com/r/Professors/comments/1fzjai1/strangest_way_a_student_addressed_me/")["bro"].
 
-#example-box[
+#example[
   *Kapur:* I was amused to read this as if I recall correctly, you never called me by my first name when you were at UNM. You always called me Prof. And, many times, I would jokingly call you back as Prof.
   
   *Vu:* Yes, for some reason I enjoy calling you "Professor" (without appending a last or first name).  The use of Prof. Vu may have foreshadowed my future in academia.
@@ -3642,7 +3781,7 @@ Your funding (@chap:funding) covers tuition, health insurance, and a stipend, so
 
 #caution-block[As an #gls("F-1") student, there are _legal restrictions_ on how and where you can work (@chap:visa). The #link("https://www.ice.gov/sevis/employment")[Student and Exchange Visitor Program] explains that qualifying on-campus work is generally permitted, while off-campus work requires specific authorization (#gls("CPT-OPT", first:true)). Do not take side gigs or freelance work without checking with your designated school official first; unauthorized employment can jeopardize your visa status.]
 
-// #example-box[
+// #example[
 //   My international PhD student, Hai, works at Amazon during the summer (where interntional students are allowed to work). Because he did well during his internship, Amazon offered him to continue working there during the next semester, where he is scheduled to be a full time GRA student. He cannot do part-time GRA because that would void his benefits (e.g., health insurance, tuition) and violate his visa status. 
 // ]
 
@@ -3714,7 +3853,7 @@ In general, tipping on the pre-tax amount is common and the logic is that tax is
 // % \end{commentbox}
 
 #pagebreak()
-= Rankings of CS PhD programs <chap:rankings>
+= Rankings of CS PhD Programs <chap:rankings>
 //#chapter-opener([CSRankings.org is a ranking system based on faculty publications at top CS conferences. CSPicks is not a ranking system and instead focuses on exploring the research strengths of CS departments and faculty.])
 
 #simpsons[The whole damn system is wrong!]
@@ -3892,14 +4031,14 @@ My goal is thus to level the playing field by providing info that is not readily
 #emph[I hope to encourage more students with such backgrounds to apply and succeed.]
 
 
-#example-box[
+#example[
   I was a first-generation PhD student and was very much on my own navigating the admission process---there was no one to ask for help, no Reddit, Facebook, or resources like this book.
 
   *Fun fact*: I was the first PhD student in my family and my extended family. My parents were war refugees and did not finish high school (though my dad eventually got his GED). I was the first one to go to college (Penn State), and then grad school. This helps inspire my cousins, and in total our family has 15+ Nittany Lions, several MS, 2 PhDs (me in CS and the other in Finance), and 1 MD. So, be the first and create a path for others to follow!
 ]
   
 
-=== Why This Book (Instead Of Others)? <sec:why-this-book>
+=== Why This Book (Instead of Others)? <sec:why-this-book>
 
 This book aims to be a comprehensive guide to the CS PhD admission process in the US.  It is based on my and other contributors' experiences. I try to explain _the reasons behind the admission process_.
 While there are numerous #link("https://code.roars.dev/phd-cs-us")[resources online] that tell you _"what"_ to do, few explain the _"why"_---why LORs matter so much, why you should not draft your own LOR, why you should contact professors, etc. Moreover, it aims to help _international students_ who have very different backgrounds and experiences than domestic students (e.g., asking for LORs, research experience, cultural differences, etc.)#footnote([Though of course, domestic students often face similar challenges as international students, especially those from smaller schools or underrepresented groups.]).  Understanding the reason and mindset of the adcom and profs. can help you prepare better. 
@@ -3911,7 +4050,7 @@ Finally, this book is highly _opinionated_ and _subjective_, which is both a str
 
 
 
-=== How to Read This Book?
+=== How to Read This Book
 This book is designed to be read in any order. So you can start with any chapter that fits your current needs and stage in the application process. If you want the shortest route to understanding the book's admissions advice, begin with how I actually review an application (@sec:ievaluate); it explains why the later chapters emphasize specific LORs, concrete research evidence, a tailored SOP, and faculty advocacy. If you are still an undergraduate, start with research opportunities (@chap:research-opportunities). Domestic students can jump to @chap:domestic-students and fellowship advice (@chap:fellowships).
 
 // % \begin{commentbox}
