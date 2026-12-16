@@ -2,9 +2,9 @@
 
 **PhD Demystify** is an insider’s guide to computer science PhD admissions in the United States. It explains how admissions work and helps prospective students, especially applicants from abroad or from less well-known institutions, prepare to apply. The companion tool, **CSPicks**, helps students explore faculty, programs, and research areas.
 
-- Read the [free PDF](https://roars.dev/phd-cs-us/demystify.pdf).
-- Get the [Kindle edition](https://www.amazon.com/dp/B0F41HP6Y2).
-- Explore computer science programs and faculty with [CSPicks](https://cspicks.roars.dev).
+- `Book` Read the [free PDF](https://roars.dev/phd-cs-us/demystify.pdf).
+- `Book` Get the [Kindle edition](https://www.amazon.com/dp/B0F41HP6Y2).
+- `Tool` Explore computer science programs and faculty with [CSPicks](https://cspicks.roars.dev).
 
 ## Academic guides
 
@@ -15,12 +15,14 @@
 | [Faculty applications](faculty-applications.md) | Finding positions, assembling your application, interviewing, and negotiating offers |
 | [Faculty resources](faculty-resources.md) | Building a lab, mentoring, grants, teaching, service, tenure, and promotion |
 
-Each link shows when its source was last updated, and each section lists the most recently updated resources first.
+Each guide puts firsthand accounts and widely used writings before institutional references.
+Tags such as `Book`, `Slides`, and `Example` identify the main resource in each entry.
+Dates indicate the most recent known update to a source.
 
 ## More from ThanhVu Nguyen
 
-- [ROARS Lab Advising Guide](https://roars.dev/phd-cs-us/advising.pdf) — answers to common questions about advising, lab culture, and what it means to fit in the ROARS Lab.
-- [Vietnamese CS professors in the U.S.](https://vietprofs.roars.dev/) — a directory of tenure-line faculty and their research areas.
+- `Guide` [ROARS Lab Advising Guide](https://roars.dev/phd-cs-us/advising.pdf) — answers to common questions about advising, lab culture, and what it means to fit in the ROARS Lab.
+- `Directory` [Vietnamese CS professors in the U.S.](https://vietprofs.roars.dev/) — a directory of tenure-line faculty and their research areas.
 
 ## Sources and contributions
 

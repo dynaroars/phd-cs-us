@@ -132,7 +132,7 @@ jobs:
         with:
           ref: ${{ github.event.repository.default_branch }}
           fetch-depth: 0
-      - name: Label links with update dates and sort sections newest first
+      - name: Refresh link dates and preserve guide order
         run: python3 .github/scripts/link_dates.py --verbose
         env:
           GITHUB_TOKEN: ${{ github.token }}

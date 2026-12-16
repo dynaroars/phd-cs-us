@@ -1,9 +1,8 @@
-"""Label guide links with their last-updated dates and sort each section newest first.
+"""Label guide links with their last-updated dates and preserve the order in each guide.
 
 For every bullet in the academic guides, this script looks up when each linked
 resource was last updated, appends the most recent date as "(updated Mon YYYY)",
-and orders each run of bullets from the most to the least recently updated.
-Bullets without a known date keep their relative order after the dated ones.
+and leaves each bullet in place.
 
 Dates only move forward: an existing label is replaced only by a later date, so a
 failed or blocked request never erases a date found earlier or added by hand.
@@ -332,14 +331,11 @@ def process(files, check=False, verbose=False):
     for name, lines in documents.items():
         original = list(lines)
         for start, end in bullet_runs(lines):
-            entries = []
-            for position, line in enumerate(lines[start:end]):
-                body, current = parse_label(line)
+            for index in range(start, end):
+                body, current = parse_label(lines[index])
                 dates = [found[url][0] for url in LINK.findall(body) if found.get(url, (None,))[0]]
                 best = max([d for d in dates + [current] if d], default=None)
-                text = f"{body.rstrip()} {label(best)}" if best else body.rstrip()
-                entries.append(((-best[0], -best[1]) if best else (1, 0), position, text))
-            lines[start:end] = [text for _, _, text in sorted(entries)]
+                lines[index] = f"{body.rstrip()} {label(best)}" if best else body.rstrip()
         if lines != original:
             changed.append(name)
             if not check:
