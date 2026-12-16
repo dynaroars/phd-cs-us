@@ -4,7 +4,9 @@
 
 - `Book` Read the [free PDF](https://roars.dev/phd-cs-us/demystify.pdf).
 - `Book` Get the [Kindle edition](https://www.amazon.com/dp/B0F41HP6Y2).
-- `Tool` Explore computer science programs and faculty with [CSPicks](https://cspicks.roars.dev).
+- `Tool` [CSPicks Search](https://cspicks.roars.dev) — Find CS faculty and compare departments with the ROARS Lab’s search tool.
+- `Job board` [CSPicks Jobs](https://cspicks.roars.dev/jobs.html) — The ROARS Lab lists faculty openings, postdocs, research jobs, and internships.
+- `Directory` [CSPicks Awards & Grants](https://cspicks.roars.dev/grants.html) — The ROARS Lab tracks fellowships and funding calls for students and faculty.
 
 ## Academic guides
 

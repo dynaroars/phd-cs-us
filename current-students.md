@@ -29,6 +29,7 @@ Resources for getting started, working with an advisor, doing and sharing resear
 - `Template` [Individual development plan](https://grad.umn.edu/academic-career-support/individual-development-plan) — University of Minnesota templates for setting research and career goals with a mentor.
 - `Guide` [Support when changing advisors](https://rackham.umich.edu/about/directory/graduate-student-and-program-consultation-services/transitional-support-for-change-of-advisors/) — Michigan Rackham’s example of a departmental transition process.
 - `Policy` [Graduate funding and enrollment](https://gradschool.cornell.edu/financial-support/graduate-funding-and-enrollment/), [leaves of absence](https://gradschool.cornell.edu/policies/leaves-of-absence/), and [disability policies](https://gradschool.cornell.edu/policies/disability-policies/) — Cornell examples of practical questions to take to your own graduate school.
+- `Directory` [CSPicks Awards & Grants](https://cspicks.roars.dev/grants.html) — The ROARS Lab tracks student fellowships and research awards so you can plan applications around upcoming deadlines.
 - `Collection` [Graduate fellowships and application examples](prospective-students.md#funding-and-fellowships) — See this guide’s collection of fellowship essays and research plans from Victoria Dean, Tara Safavi, and other applicants.
 
 ## Research and reading
@@ -93,6 +94,7 @@ Resources for getting started, working with an advisor, doing and sharing resear
 - `Interview` [NeurIPS 2018 Through the Eyes of First-Timers](https://syncedreview.com/2018/12/19/neurips-2018-through-the-eyes-of-first-timers/) — Fangyu Cai interviews first-time attendees about navigating a large ML conference. (updated Dec 2018)
 - `Article` [Hitchhiker’s Guide to Organizing an Academic Workshop](https://medium.com/%40erl.leads/hitchhikers-guide-to-organizing-an-academic-workshop-cc9a5b1c32c9) — Ben Eysenbach and Surya Bhupatiraju on organizing an ICML workshop.
 - `Article` [Tips for first-time FAccT attendees](https://facct-blog.github.io/2025-06-22/newcomers) — Divya Shanmugam, Lin Kyi, and Maria Antoniak suggest ways to plan sessions and meet researchers at FAccT. (updated Jun 2025)
+- `Tool` [CSPicks CS Confs](https://cspicks.roars.dev/csconfs.html) — Check the ROARS Lab’s conference calendar for submission deadlines and meeting dates in your area.
 
 ## Internships and careers
 
@@ -101,6 +103,7 @@ Resources for getting started, working with an advisor, doing and sharing resear
 - `Guide` [The PhD job hunt](https://lazowska.cs.washington.edu/jobs.pdf) — Ed Lazowska’s guide to different research positions. (updated Jun 2002)
 - `Example` [Writing a Google AI Residency Cover Letter](https://web.archive.org/web/20260817180455/https://colinraffel.com/blog/writing-a-google-ai-residency-cover-letter.html) — archived examples and advice from Katherine Lee and Ben Eysenbach. (updated Jan 2019)
 - `Guide` [Planning a faculty job search](faculty-applications.md#planning-the-search) — See the faculty application guide for Shomir Wilson’s timeline and other accounts of CS searches.
+- `Job board` [CSPicks Jobs](https://cspicks.roars.dev/jobs.html) — Search the ROARS Lab’s listings for PhD internships, postdocs, and research positions in industry and national labs.
 - `Collection` [Career exploration for STEM graduate students](https://www.gsas.columbia.edu/content/career-exploration-stem-graduate-students) — Columbia’s directory of self-assessments and career planning tools.
 - `Collection` [PhD student career resources](https://luddy.iu.edu/student-portal/career-services/phd-students/index.html) — Indiana University’s Luddy School, covering academic, industry, and government roles.
 - `Guide` [STEM OPT Hub](https://studyinthestates.dhs.gov/stem-opt-hub) — The U.S. Department of Homeland Security provides STEM OPT guidance for F-1 students and employers.

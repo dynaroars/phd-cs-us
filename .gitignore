@@ -304,3 +304,6 @@ TSWLatexianTemp*
 advising.tex
 advising.html
 lab-manual.tex
+
+# Local copies of academic guide sources
+/resources/
