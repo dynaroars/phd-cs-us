@@ -68,7 +68,7 @@ Apply these rules when shortlisting, reviewing, and publishing additions to any 
    Keep *PhD Demystify* first in **Preparing and applying** and Chidambaram’s handbook first in **Starting a faculty position**.
 4. Check the placement of each addition before publishing.
    During scheduled reviews, classify each approved resource as `writing` or `reference`.
-   The publisher inserts a new writing after the section’s lead recommendation and appends a reference at the end.
+   Insert new writing after the section’s lead recommendation and append references at the end.
 
 ## Tag each resource
 
@@ -114,9 +114,5 @@ At publication time, check the latest default branch for additions by another re
 Report the links accepted, reasons for omissions, and any sources that need another attempt.
 
 The separate [GitHub Actions workflow](.github/workflows/academic-guide-links.yml) runs on Tuesdays and Fridays at 9:23 a.m. Eastern.
-Claude Haiku 4.5 shortlists up to eight candidates from rotating searches, advice indexes, and upstream repositories.
-The workflow records the shortlist in an issue and asks GPT-5.3-Codex to review the retrieved documents.
-It publishes up to four verified additions, closes the issue, and refreshes dates without changing the reading order.
-If a model request fails, report the review as incomplete.
-
-Use the `check_models` input on a manual run to check Copilot access without publishing anything. Model access requires either the organization’s Copilot CLI policy for GitHub Actions or a repository Actions secret named `ACADEMIC_GUIDE_COPILOT_TOKEN` containing a fine-grained token with the Copilot Requests permission. Issue and repository writes use the built-in GitHub Actions token.
+It refreshes source dates in the four guides, preserves the reading order, and rebuilds the site when dates change.
+Claude routines handle discovery and review independently.
