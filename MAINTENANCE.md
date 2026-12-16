@@ -14,6 +14,30 @@ Use this playbook to update the book’s companion resources and keep the guide 
 
 Place a resource where its main audience will look for it. Cross-link to that section when another stage benefits from the same material. Keep a direct link in both guides when it serves a distinct decision in each.
 
+## Scout for missing advice
+
+Read the existing entries in the target section and recent link review issues before searching.
+Choose a question a reader still cannot answer, and vary the question and the authors across runs.
+
+| Guide | Questions worth searching | Documents to look for |
+| --- | --- | --- |
+| Prospective students | How do I start research without a local lab or compare offers with different summer funding? | A first collaboration, annotated application, or comparison of actual offers |
+| Current students | How do I change advisors, recover from a failed project, or agree on when to graduate? | A student’s account, thesis proposal, or advising agreement |
+| Faculty applications | What changes for a teaching position, a second search, or a two-body hire? | An applicant’s dossier, interview notes, or account of negotiations |
+| Faculty resources | How do I budget for students, revise a rejected grant, or prepare a tenure dossier? | A professor’s budget, proposal revision, or redacted dossier |
+
+Search for the decision alongside terms authors use, e.g., “my first NSF rejection” or “what I changed on my second faculty search”.
+Follow citations and links from essays, lab manuals, and faculty advice indexes to other authors.
+Include personal domains, GitHub repositories, and university-hosted documents.
+Use reputation as a starting point and judge each document by the evidence and experience it offers.
+A detailed account by a first-time applicant can fill a gap that a professor’s general advice leaves open.
+
+In a manual or Claude routine review issue, record the direct URL, title, author, proposed guide and section, and one concrete contribution missing from the closest existing entry.
+Check for alternate URLs, mirrors, archived copies, and a talk that repeats an existing essay.
+Keep complementary formats together when they cover the same work.
+Skip previously rejected material unless the content changed or a verification problem was resolved.
+Document blocked searches and return an empty shortlist if nothing meets the criteria.
+
 ## Find and evaluate resources
 
 1. Inventory the existing links by topic and stage. Look for missing decisions or perspectives, such as comparing teaching and tenure-track roles, planning a dissertation, or setting expectations with lab members.
@@ -84,6 +108,15 @@ Preserve the [reading order](#select-and-order-resources-in-all-four-guides) in 
 
 ## Scheduled link reviews
 
-The [GitHub Actions workflow](.github/workflows/academic-guide-links.yml) is scheduled for Tuesdays and Fridays at 9:23 a.m. Eastern. Claude Haiku 4.5 shortlists new resources from web search, resource indexes, and recent upstream forks. When it finds candidates, the workflow opens a GitHub issue with the shortlist. GPT-5.3-Codex then reviews the retrieved sources against this playbook and the existing guides. The workflow commits approved links, requests a GitHub Pages rebuild, and closes the issue with the outcome. Each run can shortlist up to eight candidates and add up to four links. A final job then runs `link_dates.py` on the default branch. It labels newly added links, refreshes the dates of existing links, applies the ordering rules above, and commits and publishes any changes.
+Claude routines should read [CLAUDE.md](CLAUDE.md) and this playbook at the start of each run.
+At review time, reopen the shortlisted sources and verify each proposed attribution and description against the actual document.
+At publication time, check the latest default branch for additions by another reviewer.
+Report the links accepted, reasons for omissions, and any sources that need another attempt.
+
+The separate [GitHub Actions workflow](.github/workflows/academic-guide-links.yml) runs on Tuesdays and Fridays at 9:23 a.m. Eastern.
+Claude Haiku 4.5 shortlists up to eight candidates from rotating searches, advice indexes, and upstream repositories.
+The workflow records the shortlist in an issue and asks GPT-5.3-Codex to review the retrieved documents.
+It publishes up to four verified additions, closes the issue, and refreshes dates without changing the reading order.
+If a model request fails, report the review as incomplete.
 
 Use the `check_models` input on a manual run to check Copilot access without publishing anything. Model access requires either the organization’s Copilot CLI policy for GitHub Actions or a repository Actions secret named `ACADEMIC_GUIDE_COPILOT_TOKEN` containing a fine-grained token with the Copilot Requests permission. Issue and repository writes use the built-in GitHub Actions token.
