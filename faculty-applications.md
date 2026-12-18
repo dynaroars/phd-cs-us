@@ -15,8 +15,8 @@ Start by comparing roles and building a shortlist, then prepare the application 
 - `Report` [CRA Taulbee Survey](https://cra.org/resources/taulbee-survey/) — CRA reports annual data on computing PhD enrollment, degrees, and employment. (updated Sep 2026)
 - `Collection` [CRA teaching faculty resources](https://cra.org/teaching-faculty/) — CRA collects recommendations for hiring and evaluating teaching faculty in computing. (updated Aug 2018)
 - `Guide` [Teaching Track Faculty](https://www.cs.cmu.edu/education/teaching-faculty/) — Carnegie Mellon School of Computer Science’s description of teaching-track ranks, appointment terms, and duties.
-- `Job board` [CSPicks Jobs](https://cspicks.roars.dev/jobs.html) — Filter the ROARS Lab’s faculty openings by research area and location, then compare teaching and research positions.
-- `Tool` [CSPicks Search](https://cspicks.roars.dev) — Use the ROARS Lab’s faculty search to identify potential collaborators before applying to a department.
+- `Job board` [CSPicks Jobs](https://cspicks.roars.dev/jobs.html) — Filter the ROARS Lab’s faculty openings by research area and location, then compare teaching and research positions. (updated Dec 2026)
+- `Tool` [CSPicks Search](https://cspicks.roars.dev) — Use the ROARS Lab’s faculty search to identify potential collaborators before applying to a department. (updated Dec 2026)
 - `Job board` [CRA Career Center](https://careercenter.cra.org/) — CRA lists research and faculty positions in computing.
 - `Job board` [ACM Career and Job Center](https://jobs.acm.org/) — ACM lists computing positions in academia and industry.
 - `Job board` [AcademicJobsOnline computer science listings](https://academicjobsonline.org/ajo/cs/All%20areas) — AcademicJobsOnline lists openings by institution and accepts applications for participating departments.

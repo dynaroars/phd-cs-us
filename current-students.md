@@ -26,10 +26,10 @@ Resources for getting started, working with an advisor, doing and sharing resear
 - `Course` [The Tao of PhD](https://courses.cs.washington.edu/courses/cse590x/22wi/) — University of Washington seminar on navigating graduate school. (updated Oct 2022)
 - `Policy` [SCS Doctoral Advising Values](https://www.cs.cmu.edu/education/phd/doctoral-advising/values) — Carnegie Mellon School of Computer Science’s paired commitments for PhD advisers and students on communication, credit, boundaries, and support.
 - `Template` [Graduate student mentoring guide and shared-expectations templates](https://rackham.umich.edu/faculty-and-staff/resources-for-directors/mentoring/) — Michigan’s Rackham Graduate School provides templates for agreeing on meetings, feedback, and responsibilities.
-- `Template` [Individual development plan](https://grad.umn.edu/academic-career-support/individual-development-plan) — University of Minnesota templates for setting research and career goals with a mentor.
+- `Template` [Individual development plan](https://grad.umn.edu/academic-career-support/individual-development-plan) — University of Minnesota templates for setting research and career goals with a mentor. (updated Dec 2026)
 - `Guide` [Support when changing advisors](https://rackham.umich.edu/about/directory/graduate-student-and-program-consultation-services/transitional-support-for-change-of-advisors/) — Michigan Rackham’s example of a departmental transition process.
 - `Policy` [Graduate funding and enrollment](https://gradschool.cornell.edu/financial-support/graduate-funding-and-enrollment/), [leaves of absence](https://gradschool.cornell.edu/policies/leaves-of-absence/), and [disability policies](https://gradschool.cornell.edu/policies/disability-policies/) — Cornell examples of practical questions to take to your own graduate school.
-- `Directory` [CSPicks Awards & Grants](https://cspicks.roars.dev/grants.html) — The ROARS Lab tracks student fellowships and research awards so you can plan applications around upcoming deadlines.
+- `Directory` [CSPicks Awards & Grants](https://cspicks.roars.dev/grants.html) — The ROARS Lab tracks student fellowships and research awards so you can plan applications around upcoming deadlines. (updated Dec 2026)
 - `Collection` [Graduate fellowships and application examples](prospective-students.md#funding-and-fellowships) — See this guide’s collection of fellowship essays and research plans from Victoria Dean, Tara Safavi, and other applicants.
 
 ## Research and reading
@@ -71,7 +71,7 @@ Resources for getting started, working with an advisor, doing and sharing resear
 - `Slides` [How to be a good reviewer](https://web.archive.org/web/20260209110718/https://cvpr2022.thecvf.com/sites/default/files/2021-11/How%20to%20be%20a%20good%20reviewer-tutorials%20for%20cvpr2022%20reviewers.pptx.pdf) — The CVPR 2022 program chairs explain what to include in a constructive review (archived slides). (updated Nov 2021)
 - `Guide` [ICML reviewer tutorial](https://icml.cc/Conferences/2022/ReviewerTutorial) and [CVPR reviewer guidelines](https://cvpr.thecvf.com/Conferences/2026/ReviewerGuidelines) — Compare how ICML trains reviewers and how CVPR asks them to assess submissions. (updated 2026)
 - `Collection` [MIT EECS Communication Lab’s CommKit](https://mitcommlab.mit.edu/eecs/use-the-commkit/) — guides and examples for papers, abstracts, posters, talks, and dissertations.
-- `Policy` [Conference Submission Review Policy](https://www.sigplan.org/Resources/Policies/Review/) — ACM SIGPLAN’s guidance on fair review and conflicts of interest. (updated Nov 2026)
+- `Policy` [Conference Submission Review Policy](https://www.sigplan.org/Resources/Policies/Review/) — ACM SIGPLAN’s guidance on fair review and conflicts of interest. (updated Dec 2026)
 - `Policy` [ACM publications policies](https://www.acm.org/publications/policies) and [artifact review and badging](https://www.acm.org/publications/policies/artifact-review-and-badging-current) — ACM explains publication responsibilities and how reviewers evaluate research artifacts.
 
 ## Milestones and dissertation
@@ -94,7 +94,7 @@ Resources for getting started, working with an advisor, doing and sharing resear
 - `Interview` [NeurIPS 2018 Through the Eyes of First-Timers](https://syncedreview.com/2018/12/19/neurips-2018-through-the-eyes-of-first-timers/) — Fangyu Cai interviews first-time attendees about navigating a large ML conference. (updated Dec 2018)
 - `Article` [Hitchhiker’s Guide to Organizing an Academic Workshop](https://medium.com/%40erl.leads/hitchhikers-guide-to-organizing-an-academic-workshop-cc9a5b1c32c9) — Ben Eysenbach and Surya Bhupatiraju on organizing an ICML workshop.
 - `Article` [Tips for first-time FAccT attendees](https://facct-blog.github.io/2025-06-22/newcomers) — Divya Shanmugam, Lin Kyi, and Maria Antoniak suggest ways to plan sessions and meet researchers at FAccT. (updated Jun 2025)
-- `Tool` [CSPicks CS Confs](https://cspicks.roars.dev/csconfs.html) — Check the ROARS Lab’s conference calendar for submission deadlines and meeting dates in your area.
+- `Tool` [CSPicks CS Confs](https://cspicks.roars.dev/csconfs.html) — Check the ROARS Lab’s conference calendar for submission deadlines and meeting dates in your area. (updated Dec 2026)
 
 ## Internships and careers
 
@@ -103,7 +103,7 @@ Resources for getting started, working with an advisor, doing and sharing resear
 - `Guide` [The PhD job hunt](https://lazowska.cs.washington.edu/jobs.pdf) — Ed Lazowska’s guide to different research positions. (updated Jun 2002)
 - `Example` [Writing a Google AI Residency Cover Letter](https://web.archive.org/web/20260817180455/https://colinraffel.com/blog/writing-a-google-ai-residency-cover-letter.html) — archived examples and advice from Katherine Lee and Ben Eysenbach. (updated Jan 2019)
 - `Guide` [Planning a faculty job search](faculty-applications.md#planning-the-search) — See the faculty application guide for Shomir Wilson’s timeline and other accounts of CS searches.
-- `Job board` [CSPicks Jobs](https://cspicks.roars.dev/jobs.html) — Search the ROARS Lab’s listings for PhD internships, postdocs, and research positions in industry and national labs.
+- `Job board` [CSPicks Jobs](https://cspicks.roars.dev/jobs.html) — Search the ROARS Lab’s listings for PhD internships, postdocs, and research positions in industry and national labs. (updated Dec 2026)
 - `Collection` [Career exploration for STEM graduate students](https://www.gsas.columbia.edu/content/career-exploration-stem-graduate-students) — Columbia’s directory of self-assessments and career planning tools.
 - `Collection` [PhD student career resources](https://luddy.iu.edu/student-portal/career-services/phd-students/index.html) — Indiana University’s Luddy School, covering academic, industry, and government roles.
 - `Guide` [STEM OPT Hub](https://studyinthestates.dhs.gov/stem-opt-hub) — The U.S. Department of Homeland Security provides STEM OPT guidance for F-1 students and employers.

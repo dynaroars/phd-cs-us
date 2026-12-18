@@ -71,8 +71,8 @@ Use [PhD Demystify](README.md#phd-demystify) for a walkthrough of admissions.
 - `Guide` [Advice on applying to graduate school](https://gradschool.duke.edu/admissions/how-choose-right-graduate-school/advice-applying-graduate-school/) — Duke graduate students on comparing departments and finding fit. (updated Jun 2022)
 - `Example` [Research assistantship offer example](files/gra_offer.pdf) and [teaching assistantship offer example](files/gta_offer.pdf) — George Mason University’s sample letters let you compare appointment terms for research and teaching. (updated Nov 2026)
 - `Checklist` [Questions to ask graduate advisors and lab members](https://www.cs.columbia.edu/wp-content/uploads/2019/03/Get-Advisor.pdf) — Columbia CS lists questions to ask students and faculty separately about lab life. (updated Mar 2019)
-- `Tool` [CSPicks Search](https://cspicks.roars.dev) — Use the ROARS Lab’s search to find faculty by research area and compare CS departments side by side.
-- `Tool` [CSPicks Ranking Simulator](https://cspicks.roars.dev/simulator.html) — The ROARS Lab’s simulator shows how adding or moving a professor changes a department’s estimated ranking.
+- `Tool` [CSPicks Search](https://cspicks.roars.dev) — Use the ROARS Lab’s search to find faculty by research area and compare CS departments side by side. (updated Dec 2026)
+- `Tool` [CSPicks Ranking Simulator](https://cspicks.roars.dev/simulator.html) — The ROARS Lab’s simulator shows how adding or moving a professor changes a department’s estimated ranking. (updated Dec 2026)
 - `Tool` [CSRankings](https://csrankings.org/) and [DBLP](https://dblp.org/) — Use Emery Berger’s CSRankings to find groups by area and the dblp team’s bibliography to check individual papers.
 - `Guide` [PhD Advising Guide](https://www.cs.stanford.edu/phd-milestones-progress-guidelines/phd-advising-guide) — Stanford CS’s example of advisor matching and advising expectations.
 
@@ -89,10 +89,10 @@ Use [PhD Demystify](README.md#phd-demystify) for a walkthrough of admissions.
 - `Example` [NSF personal statement on computer science](https://tsafavi.github.io/assets/pdf/nsf-personal.pdf) — Tara Safavi opens with her unconventional introduction to CS and traces her research interests. (updated Oct 2020)
 - `Example` [Research statement on embodied AI](https://devendrachaplot.github.io/misc/DevendraChaplot_Statement2019.pdf) — Devendra Singh Chaplot brings machine learning, computer vision, and robotics together in a fellowship statement. (updated Sep 2020)
 - `Example` [On Controlled De Entanglement for Language Technologies](https://www.cs.cmu.edu/~srallaba/pdfs/fellowships_mothersheet.pdf) — Sai Krishna Rallabandi proposes work on separating factors in language representations. (updated Jun 2020)
-- `Example` [Paul Liang’s fellowship research statement](https://web.archive.org/web/20220813085911/https://www.cs.cmu.edu/~pliang/research_statement_paul_liang_2020.pdf) — Paul Liang describes his research for a Facebook Fellowship application (archived). (updated Sep 2020)
+- `Example` [Paul Liang’s fellowship research statement](https://web.archive.org/web/20220813085911/https://www.cs.cmu.edu/~pliang/research_statement_paul_liang_2020.pdf) — Paul Liang describes his research for a Facebook Fellowship application (archived). (updated Aug 2022)
 - `Video` [NDSEG fellowship experience](https://www.youtube.com/watch?v=wM7ifVtxRqk) — Lorin Achey walks through sample NDSEG essays, résumé, and research proposal. (updated Apr 2025)
 - `Directory` [Computer science awards, scholarships, and fellowships](https://github.com/chinasatokolo/csGraduateFellowships) — Chinasa T. Okolo lists funding opportunities for computing students to investigate by eligibility. (updated Jul 2026)
-- `Directory` [CSPicks Awards & Grants](https://cspicks.roars.dev/grants.html) — Use the ROARS Lab’s audience and deadline filters to find fellowships open to prospective students.
+- `Directory` [CSPicks Awards & Grants](https://cspicks.roars.dev/grants.html) — Use the ROARS Lab’s audience and deadline filters to find fellowships open to prospective students. (updated Dec 2026)
 - `FAQ` [NSF GRFP applicant FAQ](https://www.nsf.gov/funding/initiatives/grfp/applicants/faq) — NSF answers questions about eligibility and application requirements for the graduate fellowship. (updated Nov 2026)
 - `Guide` [Graduate funding overview](https://engineering.princeton.edu/graduate-studies/funding) — Princeton’s examples of stipends, assistantships, and fellowships. (updated Feb 2026)
 
