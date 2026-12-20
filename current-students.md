@@ -9,6 +9,7 @@ Resources for getting started, working with an advisor, doing and sharing resear
 ## PhD life and mentoring
 
 - `Guide` [ROARS Lab Advising Guide](advising.pdf) — ThanhVu Nguyen’s account of advising expectations and lab culture. (updated Dec 2026)
+- `Guide` [Research meeting guidelines](https://jvgemert.github.io/meetings.pdf) — Jan van Gemert explains what an advisor is trying to learn when asking about your choice of baselines, experiments, or research question. (updated Nov 2025)
 - `Guide` [So Long, and Thanks for the PhD](https://www.cs.unc.edu/~azuma/hitch4.html) — Ronald T. Azuma draws on his PhD to explain how to stay motivated and finish a dissertation. (updated Feb 2019)
 - `Article` [A Survival Guide to a PhD](https://karpathy.github.io/2016/09/07/phd/) — Andrej Karpathy describes choosing projects, writing papers, and making time for internships. (updated Sep 2016)
 - `Guide` [How to Be a Successful PhD Student](https://www.cs.jhu.edu/~mdredze/publications/HowtoBeaSuccessfulPhDStudent.pdf) — Mark Dredze and Hanna Wallach explain how to manage research projects and work with an advisor in NLP and ML. (updated May 2014)
@@ -35,6 +36,7 @@ Resources for getting started, working with an advisor, doing and sharing resear
 ## Research and reading
 
 - `Talk` [You and Your Research](https://www.cs.virginia.edu/~robins/YouAndYourResearch.html) — Richard Hamming describes how he chose research problems and why he set aside time to think about them.
+- `Slides` [Do Good Research!](https://people.csail.mit.edu/fredo/DoGoodResearch.pdf) — Frédo Durand suggests ways to test a risky idea early and decide whether you could measure success if it worked. (updated Jan 2022)
 - `Paper` [How to Read a Paper](https://web.stanford.edu/class/cs245/readings/how-to-read-a-paper.pdf) — Srinivasan Keshav’s three passes help you decide when to skim a paper and when to reconstruct its argument. (updated Feb 2016)
 - `Guide` [How to Read a Technical Paper](https://www.cs.jhu.edu/~jason/advice/how-to-read-a-paper.html) — Jason Eisner suggests questions to ask while reading and evaluating a technical paper. (updated Aug 2018)
 - `Guide` [How to do research](https://people.csail.mit.edu/billf/publications/How_To_Do_Research.pdf) — Bill Freeman explains why students who excel at problem sets can struggle with open-ended research and how to get started. (updated Mar 2013)
@@ -57,6 +59,11 @@ Resources for getting started, working with an advisor, doing and sharing resear
 ## Writing, publishing, and peer review
 
 - `Article` [Write the Paper First](https://www.cs.jhu.edu/~jason/advice/write-the-paper-first.html) — Jason Eisner on using a draft to clarify a research project. (updated Jul 2026)
+- `Template` [Empty storyline template](https://jvgemert.github.io/assets/pdf/storyline-empty.pdf) — Jan van Gemert’s [guide to argumentation and evidence](https://jvgemert.github.io/storyline.pdf) and one-page outline help you match each claim in a machine learning paper to experimental evidence. (updated Dec 2026)
+- `Guide` [Common Errors in Technical Writing](https://www.ece.ucdavis.edu/~jowens/commonerrors.html) — John Owens shows how to fix awkward citations, spacing errors in LaTeX, and incorrect BibTeX entries. (updated Sep 2026)
+- `Guide` [Rebuttal advice](https://people.csail.mit.edu/fredo/rebuttal_advice.txt) — Frédo Durand draws on SIGGRAPH reviews to explain which objections to answer first and how to help reviewers find your replies. (updated Mar 2015)
+- `Article` [Technical Paper Rebuttals Aren’t Just For “Factual Errors”](https://aaronhertzmann.com/2020/07/13/rebuttals.html) — Aaron Hertzmann recounts how his team challenged the choice of metric while agreeing with the reviewer’s numbers. (updated Jul 2020)
+- `Guide` [Reviewing and rebuttal guidelines](https://jvgemert.github.io/reviewRebut.pdf) — Jan van Gemert shows how to draft a reply to every criticism, group repeated objections, and decide what to cut. (updated Jan 2026)
 - `Talk` [How to Write a Great Research Paper](https://simon.peytonjones.org/great-research-paper/) — Simon Peyton Jones shares slides and a [recording](https://www.microsoft.com/en-us/research/video/how-to-write-a-great-research-paper-2/) on writing early and building a paper around one idea. (updated Aug 2016)
 - `Guide` [Guide for Scholarly Writing](https://shomir.net/scholarly_writing.html) — Shomir Wilson on drafting and revising a research manuscript.
 - `Guide` [How to write a technical paper](https://homes.cs.washington.edu/~mernst/advice/write-technical-paper.html) — Michael Ernst shows how to put the main point first at the level of a paper, section, or paragraph. (updated Jul 2024)
@@ -77,6 +84,7 @@ Resources for getting started, working with an advisor, doing and sharing resear
 ## Milestones and dissertation
 
 - `Guide` [How to Write Up a Ph.D. Dissertation](https://www.cs.jhu.edu/~jason/advice/how-to-write-a-thesis.html) — Jason Eisner explains how to turn separate papers into chapters and tie them together in the introduction. (updated May 2022)
+- `Checklist` [Goal of yearly evaluation meetings and go-NoGo](https://jvgemert.github.io/assets/pdf/phdEvalMeetings.pdf) — Jan van Gemert’s checklist for PhD evaluations at Delft covers risks to individual thesis chapters, gaps in training, and whether the supervision arrangement works. (updated Oct 2026)
 - `Article` [A thesis proposal is a contract](https://matt.might.net/articles/advice-for-phd-thesis-proposals/) — Matt Might explains how to agree with your committee on what work remains and what will count as finishing.
 - `Guide` [Thesis proposals](https://mitcommlab.mit.edu/eecs/commkit/thesis-proposal/) — MIT’s EECS Communication Lab explains how to present a research question and a plan for answering it.
 - `Example` [Road to the PhD](https://www.eecs.mit.edu/academics/graduate-programs/materials-and-forms-for-graduate-students/phd-academic-progress-i/) and [Berkeley EECS’s recommended PhD timeline](https://eecs.berkeley.edu/timeline/) — Compare how MIT EECS and Berkeley EECS sequence exams, proposals, and dissertation work. (updated Apr 2024)
@@ -86,6 +94,8 @@ Resources for getting started, working with an advisor, doing and sharing resear
 ## Teaching, talks, and conferences
 
 - `Guide` [How to Be a Teaching Assistant](https://www.cs.jhu.edu/~jason/advice/how-to-ta.html) — Jason Eisner explains how to prepare for sections, answer questions, and grade student work. (updated Aug 2026)
+- `Guide` [Assembling a Talk: Two Wrong Ways and a Right Way](https://www.tkim.graphics/HOWTOTALK/HowToTalk.pdf) — Theodore Kim explains how to write a script before making slides and rehearse the transitions between them. (updated Feb 2021)
+- `Guide` [Poster guidelines](https://jvgemert.github.io/poster.pdf) — Jan van Gemert suggests pairing each experiment on a poster with the question it answers and having a colleague check what comes across. (updated Nov 2025)
 - `Guide` [How to give a technical presentation](https://homes.cs.washington.edu/~mernst/advice/giving-talk.html) — Michael Ernst covers planning a talk, designing slides, and rehearsing for a technical audience. (updated Mar 2022)
 - `Guide` [Giving an Academic Talk](https://people.eecs.berkeley.edu/~jrs/speaking.html) — Jonathan Shewchuk describes how to hold an audience’s attention and make a research talk understandable.
 - `Guide` [Networking on the Network](https://vlsicad.ucsd.edu/Research/Advice/network.html) — Phil Agre on building professional relationships. (updated Jun 2002)
@@ -99,6 +109,7 @@ Resources for getting started, working with an advisor, doing and sharing resear
 ## Internships and careers
 
 - `Guide` [Computer Science Graduate Job and Interview Guide](https://csguides.github.io/grad-job-guide/) — Kevin Angstadt, Wes Weimer, and collaborators compare interviewing for research, teaching, and industry jobs.
+- `Slides` [Life after the PhD](https://people.csail.mit.edu/fredo/LifeAfterPhD.pdf) — In this 2007 talk, Frédo Durand compares faculty jobs, research positions, and startups in terms of teaching, research freedom, and job security. (updated Jul 2007)
 - `Slides` [The N Things I Wish I Knew Before the Job Search](https://people.engr.tamu.edu/rabi/N%20Things.PDF) — Maria Ebling and colleagues share lessons from their own searches for research jobs. (updated Aug 2020)
 - `Guide` [The PhD job hunt](https://lazowska.cs.washington.edu/jobs.pdf) — Ed Lazowska’s guide to different research positions. (updated Jun 2002)
 - `Example` [Writing a Google AI Residency Cover Letter](https://web.archive.org/web/20260817180455/https://colinraffel.com/blog/writing-a-google-ai-residency-cover-letter.html) — archived examples and advice from Katherine Lee and Ben Eysenbach. (updated Jan 2019)
