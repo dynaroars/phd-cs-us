@@ -9,6 +9,7 @@ Resources for getting started, working with an advisor, doing and sharing resear
 ## PhD life and mentoring
 
 - `Guide` [ROARS Lab Advising Guide](advising.pdf) — ThanhVu Nguyen’s account of advising expectations and lab culture. (updated Dec 2026)
+- `Example` [Graduate Student Expectations](https://acfreeman.dev/2025/07/22/gradcontract) — Andrew C. Freeman, a Baylor computer science professor, lists what he expects from his PhD students year by year, from course grades and the dissertation proposal to publication targets, working hours, and weekly meetings. Use it to start a conversation about your own advisor’s expectations; the course and exam milestones follow Baylor’s program. (updated Jul 2025)
 - `Guide` [Research meeting guidelines](https://jvgemert.github.io/meetings.pdf) — Jan van Gemert explains what an advisor is trying to learn when asking about your choice of baselines, experiments, or research question. (updated Nov 2025)
 - `Guide` [So Long, and Thanks for the PhD](https://www.cs.unc.edu/~azuma/hitch4.html) — Ronald T. Azuma draws on his PhD to explain how to stay motivated and finish a dissertation. (updated Feb 2019)
 - `Article` [A Survival Guide to a PhD](https://karpathy.github.io/2016/09/07/phd/) — Andrej Karpathy describes choosing projects, writing papers, and making time for internships. (updated Sep 2016)
