@@ -589,7 +589,7 @@ So far our projects, even those with industry collaborators, are all open-source
 == If someone contributes little to a paper, do they deserve co-authorship?
 
 _"Little"_ is subjective!
-We don't seek co-authors to help with our work, but if it happens that someone can help make the work better, we will share the credits.
+If it happens that someone can help make the work better, we will share the credits.
 Even if we did 90% of the work, but can't do the other 10%, and someone else can help with that 10%, then we should offer them co-authorship (the person who did most of the work is still the first author).
 The point is that if we can't ship the work without that 10%, then that 10% is highly difficult and important and therefore deserves co-authorship.
 Thus, it's not about giving co-authorship to someone who contributed a "little", but rather about giving co-authorship to someone who contributed something that we can't do ourselves that is necessary to ship the work.
@@ -629,13 +629,13 @@ But the most important thing to me is to treat rebuttal as an #emph[opportunity 
 
 - Don't do the rebuttal when we are emotionally upset (e.g., after reading the reviews).
   Take a break, calm down, and then come back to it.
-  #strong[The comments---no matter how bad they initially seem---typically have some truths in them] (e.g., if they ask a really "dumb" basic question, this could be because we assume too much and don't explain things well enough; if they don't like the problem, then may be because we didn't motivate it well enough or we submitted to the wrong venue, etc).
+  #strong[The comments---no matter how bad they initially seem---typically have some truths in them] (e.g., if they ask a really "dumb" basic question, this could be because we assume too much and don't explain things well enough; if they don't like the problem, then perhaps we didn't motivate it well enough or we submitted to the wrong venue).
 
 - #strong[Don't try to find the champion and the defectors].
-  This might be counterintuitive as it is often suggested to identify the reviewers who clearly like the paper and provide them with the ammunition to fight against the defectors.
+  This might be counterintuitive as a common strategy is identifying the reviewers who clearly like the paper and providing them with the ammunition to fight against the defectors.
   However, I don't follow this strategy because, as mentioned, even the most negative comments have some truths in them and therefore can help improve the paper.
 
-  Moreover, while a reviewer might appear to be strongly for or against the paper, they might actually be the opposite (e.g., a champion might not actually do anything to help the paper while a defector can their mind and advocate for acceptance if we can address their concerns).
+  Moreover, while a reviewer could appear to be strongly for or against the paper, they might actually be the opposite (e.g., a champion might not actually do anything to help the paper while a defector can their mind and advocate for acceptance if we can address their concerns).
   So just address the comments with the purpose to improve the paper, and don't worry about who is a champion or a defector.
 
 In most cases, especially at top confs., rebuttals do not help and papers #emph[will] get rejected; and in such cases we improve and resubmit and somtimes get best paper award, e.g., our compositional verification work was rejected at CAV'25 and got a Research Spotlight Award at NeurIPS'25.
@@ -685,7 +685,7 @@ I integrate AI #emph[extensively] into my research, and I encourage my students 
 However, I expect my students to understand the work and be responsible for it (e.g., so don't just use a couple of prompts and done).
 I #emph[do not] expect them to read AI generated code, but I expect them to iteratively interact with AI to understand how things work (the algorithm or technique behind the code). As example, for #strong[CSPicks] or #strong[VietProfs], while I don't read the 10K+ generated Typescript code, it took me hundreds of iterations with AI to get things designed and built to my liking, and even then I still actively work on improving them and adding new features.
 
-Furthermore, at least for our research prototypes in softare verification and program analysis, as AI often makes mistakes and we cannot manually check all the code or proofs, we should try to formalize our implementation and specifications and use a proof assistant like Lean to check the correctness of the code and proofs (nothing is guaranteed as Lean implementation itself can be buggy, but at least it is a lot more reliable than human!).
+Furthermore, at least for our research prototypes in software verification and program analysis, as AI often makes mistakes and we cannot manually check all the code or proofs, we should try to formalize our implementation and specifications and use a proof assistant like Lean to check the correctness of the code and proofs (nothing is guaranteed as Lean implementation itself can be buggy, but at least it is a lot more reliable than human!).
 
 Compared to coding, I do not use AI for writing as much, mostly to help with ideas and structure, but I often rewrite the content in my own words.  
 Thus, while I encourage students to use AI to help with writing, I expect them to actually read and understand the content and #emph[rewrite] to make it "theirs" (and also to avoid the AI generic flowering writing style).
