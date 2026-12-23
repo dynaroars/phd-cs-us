@@ -25,8 +25,7 @@ jobs:
       - name: Check required files exist
         run: |
           missing=0
-          for f in demystify.typ demystify.pdf advising.typ advising.pdf \
-                   nnv.typ nnv.pdf; do
+          for f in demystify.typ demystify.pdf advising.typ advising.pdf; do
             if [ ! -f "$f" ]; then echo "::error file=$f::required file $f is missing"; missing=1; fi
           done
           exit $missing
@@ -38,7 +37,7 @@ jobs:
       # Rebuild PDFs from source so the site never serves a stale or missing PDF
       - name: Compile Typst documents
         run: |
-          for f in demystify advising nnv; do
+          for f in demystify advising; do
             echo "Compiling $f.typ"
             typst compile "$f.typ" "$f.pdf"
           done

@@ -2,6 +2,7 @@
   //font: "Noto Serif",
   
   //font: "TeX Gyre Pagella",
+  lang: "en",
   size: 12pt
 )
 
@@ -35,6 +36,21 @@
 #let me = "ThanhVu (Vu) Nguyen"
 #let institute = "George Mason University"
 #let mybookgithub = "https://code.roars.dev/phd-cs-us"
+
+#set document(
+  title: mytitle + ": " + mysubtitle,
+  author: "ThanhVu Nguyen",
+  description: "An open-source insider's guide to Computer Science PhD admissions in the United States, covering how committees evaluate applicants, application materials, advisor fit, and funding.",
+  keywords: (
+    "Computer Science PhD",
+    "CS PhD admissions",
+    "PhD application guide",
+    "U.S. graduate school",
+    "statement of purpose",
+    "letters of recommendation",
+    "PhD Demystify",
+  ),
+)
 
 
 

@@ -1,3 +1,16 @@
+#set document(
+  title: "ROARS Lab Advising Guide: Answers to Common Questions",
+  author: "ThanhVu Nguyen",
+  description: "Answers to common questions about PhD advising, lab culture, expectations, and fit in the ROARS Lab at George Mason University.",
+  keywords: (
+    "PhD advising",
+    "ROARS Lab",
+    "George Mason University",
+    "Computer Science PhD",
+    "graduate advisor guide",
+  ),
+)
+
 #set page(numbering: "1", number-align: center)
 #set heading(numbering: "1.")
 #set text(lang: "en", size: 11pt)
