@@ -10,6 +10,7 @@ Start by comparing roles and building a shortlist, then prepare the application 
 ## Finding positions and choosing a track
 
 - `Guide` [A Periodic Table of Faculty Job Titles at US Universities](<https://shomir.net/faculty_periodic_table.html>) — Shomir Wilson explains U.S. faculty job titles and the appointment types applicants may encounter.
+- `Article` [Career Advice](https://www.cs.cmu.edu/~tdear/career.html) — Tony Dear reflects on his search for a first teaching faculty job after a PhD, including how job security varies by institution, what teaching experience to build, and how a sample lecture differs from a research talk. Read it when deciding between teaching and tenure-track positions. (updated Jul 2018)
 - `Article` [Fall Jobs Post 2026](https://blog.computationalcomplexity.org/2026/11/fall-jobs-post-2026.html) — Lance Fortnow’s annual outlook on the faculty job market, focused on theoretical computer science, with application advice and links to theory, CRA, and ACM job boards (November 2026). (updated Nov 2026)
 - `Job board` [CS Jobs at Primarily Undergraduate Institutions](https://cs-pui.github.io/) — Varsha Koushik, Iris Howley, and Phil Chodrow maintain a list of CS openings at undergraduate-focused institutions.
 - `Report` [CRA Taulbee Survey](https://cra.org/resources/taulbee-survey/) — CRA reports annual data on computing PhD enrollment, degrees, and employment. (updated Sep 2026)
