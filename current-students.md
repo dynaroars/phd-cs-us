@@ -37,7 +37,7 @@ Resources for getting started, working with an advisor, doing and sharing resear
 ## Research and reading
 
 - `Talk` [You and Your Research](https://www.cs.virginia.edu/~robins/YouAndYourResearch.html) — Richard Hamming describes how he chose research problems and why he set aside time to think about them.
-- `Article` [Learning to Fail](https://people.csail.mit.edu/rachit/post/learn-to-fail/) — Rachit Nigam recounts, project by project, how his undergraduate programming languages research stalled or was abandoned before one project led to a PLDI paper. Read it when a project falls through and you need to decide what to carry into the next one. (updated Dec 2018)
+- `Article` [Learning to Fail](https://people.csail.mit.edu/rachit/post/learn-to-fail/) — Rachit Nigam recounts, project by project, how his undergraduate programming languages research stalled or was abandoned before one project led to a PLDI paper. Read it when a project falls through and you need to decide what to carry into the next one. (updated Dec 2026)
 - `Slides` [Do Good Research!](https://people.csail.mit.edu/fredo/DoGoodResearch.pdf) — Frédo Durand suggests ways to test a risky idea early and decide whether you could measure success if it worked. (updated Jan 2022)
 - `Paper` [How to Read a Paper](https://web.stanford.edu/class/cs245/readings/how-to-read-a-paper.pdf) — Srinivasan Keshav’s three passes help you decide when to skim a paper and when to reconstruct its argument. (updated Feb 2016)
 - `Guide` [How to Read a Technical Paper](https://www.cs.jhu.edu/~jason/advice/how-to-read-a-paper.html) — Jason Eisner suggests questions to ask while reading and evaluating a technical paper. (updated Aug 2018)
