@@ -25,6 +25,7 @@ Start by comparing roles and building a shortlist, then prepare the application 
 ## Planning the search
 
 - `Guide` [Guide for the CS and IS Tenure-Track Job Market](https://shomir.net/tt_job_guide.html) — Shomir Wilson on timelines, applications, interviews, and offers.
+- `Paper` [The Journey to a Teaching-Oriented Faculty Position](https://peer.asee.org/683.pdf) — Tammy VanDeGrift and Janet Davis draw on their own computer science job searches to explain how to time applications to teaching-oriented colleges, put teaching first in the materials, and prepare for phone and campus interviews (2006). Check current postings for deadlines and submission procedures.
 - `Guide` [Computer Science Graduate Job and Interview Guide](https://csguides.github.io/grad-job-guide/) — Kevin Angstadt, Wes Weimer, and collaborators on searches for research university, liberal arts college, and industrial research positions, with example application materials.
 - `Guide` [Getting an academic job](https://homes.cs.washington.edu/~mernst/advice/academic-job.html) — Michael Ernst explains how to plan a search, prepare for interviews, and follow up with departments. (updated Feb 2024)
 - `Guide` [The academic job search for computer scientists in ten questions](https://docs.google.com/document/d/e/2PACX-1vSeOnC_QdaJVc3OuuMfDHVlk3QotUxvghytRFaDsrdA0uovD5axQjp8kJCM4Evu1cCf9Hg_u_Stabu1/pub) — Nicolas Papernot and Elissa Redmiles answer ten questions about applying for CS faculty positions.
