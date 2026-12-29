@@ -56,7 +56,7 @@ Use [PhD Demystify](README.md#phd-demystify) for a walkthrough of admissions.
 - `Guide` [How to get a strong recommendation letter](https://matt.might.net/articles/how-to-recommendation-letter/) — Matt Might explains how to give a professor enough firsthand evidence to write a strong letter.
 - `Guide` [Advice to graduate school recommendation letter writers](https://cs.brown.edu/people/sk/Memos/Grad-School-Recos/) — Shriram Krishnamurthi explains what admissions readers need to learn about a student from a letter. (updated Mar 2008)
 - `Guide` [Requesting recommendation letters](https://ggg.stanford.edu/advice-recommendations) — Stanford’s Goldhaber-Gordon Group lists what to send a recommender and when to ask. (updated Dec 2026)
-- `Example` [CS PhD Statements of Purpose](https://cs-sop.notion.site/) — Zhaofeng Wu, Alexis Ross, and Shannon Shen compiled applicants’ essays so you can compare statements across research areas.
+- `Example` [CS PhD Statements of Purpose](https://cs-sop.notion.site/) — Zhaofeng Wu, Alexis Ross, and Shannon Shen compiled applicants’ essays so you can compare statements across research areas. (updated Dec 2026)
 - `Guide` [Graduate School Statement of Purpose](https://mitcommlab.mit.edu/eecs/commkit/graduate-school-statement-of-purpose/) — MIT EECS Communication Lab, with annotated examples.
 - `Checklist` [Graduate application checklists](https://www.cs.stanford.edu/admissions/graduate-application-checklists) and [application fee waivers](https://engineering.stanford.edu/prospective-graduate-programs/fee-waivers) — Stanford’s examples of required materials and available fee support.
 
