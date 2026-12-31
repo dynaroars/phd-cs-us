@@ -64,6 +64,7 @@ Start by comparing roles and building a shortlist, then prepare the application 
 ## Offers and negotiation
 
 - `Article` [Another faculty job market anecdote](https://www.jessiefin.com/blog/2024/faculty_apps/) — Jessie Finocchiaro describes negotiating with deans and how the department responded to her three requests. (updated 2024)
+- `Article` [Navigating academia as a dual-career couple](https://physicstoday.aip.org/features/navigating-academia-as-a-dual-career-couple) — Toni Feder of *Physics Today* interviews people from 28 dual-career couples, mostly in physics and related fields, about when they told hiring committees, how they negotiated a second position, and what they gave up. Read it when deciding when to raise a partner’s job search. (updated Oct 2026)
 - `Guide` [Academic Job Offer and Salary Negotiations](https://grad.uw.edu/advice/academic-job-offer-and-salary-negotiations) — Briana K. Randall of the UW Career Center, published by the University of Washington Graduate School, on researching fair salaries, prioritizing requests, and getting the final terms in writing. (updated Oct 2023)
 - `Guide` [Tenure-Track Faculty Job Offer Negotiation Guide](https://careerdevelopment.princeton.edu/guides/internships-jobs/faculty-job-offer-negotiation) — Princeton’s walkthrough of preparing for a negotiation and reviewing written terms.
 - `Guide` [What you can negotiate for a faculty position](https://career.ucsf.edu/gsp/what-you-can-negotiate-faculty) — UCSF’s examples of startup funds, staffing, equipment, space, and teaching arrangements.
